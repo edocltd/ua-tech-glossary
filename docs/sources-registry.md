@@ -32,15 +32,17 @@
 | 10 | ДСТУ ISO/IEC 2382 | Стандарт | Потребує покупки/бібліотеки | ❓ |
 | 11 | СУМ (Словник укр. мови) | Словник | [sum.in.ua](https://sum.in.ua/) | 📋 |
 | 12 | Горох (IT-словник) | Спільнота | [goroh.pp.ua](https://goroh.pp.ua/) | ❓ |
-| 13 | e2u.org.ua | Словник | [e2u.org.ua](https://e2u.org.ua/) | ❓ |
+| 13 | e2u.org.ua | Словник | [e2u.org.ua](https://e2u.org.ua/) | Англо-український словник, пошук з підсвіткою | 📋 |
+| 14 | brown-uk/dict_uk | Морфологічний словник | [github.com/brown-uk/dict_uk](https://github.com/brown-uk/dict_uk/) | Словоформи, леми, теги — для валідації правопису та морфології термінів | 📋 |
 
 ## Корпуси реального вживання
 
 | # | Джерело | Тип | URL | Примітка |
 |---|---------|-----|-----|---------|
-| 14 | DOU.ua | Статті/коментарі | [dou.ua](https://dou.ua/) | Фактичне вживання в UA IT |
-| 15 | Наші проєкти | Глосарії | claude-howto, repo-translator | TRANSLATION_NOTES.md |
-| 16 | Telegram UA Dev чати | Розмовне | Різні | Потребує ручного збору |
+| 15 | DOU.ua | Статті/коментарі | [dou.ua](https://dou.ua/) | Фактичне вживання в UA IT |
+| 16 | ГРАК (корпус укр. мови) | Корпус | [sketch.uacorpus.org](https://sketch.uacorpus.org/) | Частотність вживання термінів у реальних текстах |
+| 17 | Наші проєкти | Глосарії | claude-howto, repo-translator | TRANSLATION_NOTES.md |
+| 18 | Telegram UA Dev чати | Розмовне | Різні | Потребує ручного збору |
 
 ## Як додати нове джерело
 
