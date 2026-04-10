@@ -1,0 +1,173 @@
+# DevOps та CI/CD — en ↔ uk
+
+- term_en: "container"
+  term_uk:
+    - value: "контейнер"
+      context: "загальний (Docker container)"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "image"
+  term_uk:
+    - value: "образ"
+      context: "Docker image, VM image"
+      preferred: true
+    - value: "зображення"
+      context: "графічне зображення (НЕ Docker)"
+      preferred: true
+      note: "Контекст критичний — Docker image ≠ picture image"
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "pipeline"
+  term_uk:
+    - value: "пайплайн"
+      context: "CI/CD, загальний"
+      preferred: true
+    - value: "конвеєр"
+      context: "формальна документація"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun"
+  sources:
+    - id: "community-dou"
+      value: "пайплайн"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "build"
+  term_uk:
+    - value: "збірка"
+      context: "іменник (the build)"
+      preferred: true
+    - value: "зібрати"
+      context: "дієслово (build the project)"
+      preferred: true
+    - value: "білд"
+      context: "розмовний"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun/verb"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "artifact"
+  term_uk:
+    - value: "артефакт"
+      context: "CI/CD build artifact"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "rollback"
+  term_uk:
+    - value: "відкат"
+      context: "загальний"
+      preferred: true
+    - value: "ролбек"
+      context: "розмовний"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "load balancer"
+  term_uk:
+    - value: "балансувальник навантаження"
+      context: "загальний"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "cluster"
+  term_uk:
+    - value: "кластер"
+      context: "загальний"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "scaling"
+  term_uk:
+    - value: "масштабування"
+      context: "загальний"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "monitoring"
+  term_uk:
+    - value: "моніторинг"
+      context: "загальний"
+      preferred: true
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "logging"
+  term_uk:
+    - value: "логування"
+      context: "загальний"
+      preferred: true
+    - value: "журналювання"
+      context: "формальна документація"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "environment"
+  term_uk:
+    - value: "середовище"
+      context: "загальний (dev/staging/prod environment)"
+      preferred: true
+    - value: "оточення"
+      context: "environment variable → змінна оточення"
+      preferred: true
+      note: "Для env vars використовуємо 'оточення', для deploy envs — 'середовище'"
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "uptime"
+  term_uk:
+    - value: "час роботи"
+      context: "загальний"
+      preferred: true
+    - value: "аптайм"
+      context: "розмовний"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "downtime"
+  term_uk:
+    - value: "простій"
+      context: "загальний"
+      preferred: true
+    - value: "даунтайм"
+      context: "розмовний"
+      preferred: false
+  category: "devops-ci"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"

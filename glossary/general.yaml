@@ -1,0 +1,288 @@
+# Загальні IT-терміни — en ↔ uk
+
+- term_en: "API"
+  term_uk:
+    - value: "API"
+      context: "загальний"
+      preferred: true
+      note: "Не перекладаємо — загальноприйнята абревіатура"
+  abbreviation: "API"
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "framework"
+  term_uk:
+    - value: "фреймворк"
+      context: "загальний"
+      preferred: true
+    - value: "каркас"
+      context: "формальна документація, ДСТУ"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  sources:
+    - id: "community-dou"
+      value: "фреймворк"
+    - id: "microsoft-tbx"
+      value: "платформа"
+      note: "Microsoft перекладає інакше, не прижилось в UA IT"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "library"
+  term_uk:
+    - value: "бібліотека"
+      context: "загальний"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "dependency"
+  term_uk:
+    - value: "залежність"
+      context: "загальний"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "plugin"
+  term_uk:
+    - value: "плагін"
+      context: "загальний"
+      preferred: true
+    - value: "розширення"
+      context: "браузерні розширення (Chrome/Firefox)"
+      preferred: true
+      note: "Для browser extensions використовуємо 'розширення'"
+    - value: "модуль"
+      context: "CMS-контекст (WordPress, Joomla)"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  sources:
+    - id: "community-dou"
+      value: "плагін"
+    - id: "mozilla-po"
+      value: "розширення"
+      note: "Firefox використовує 'розширення' для extensions"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "token"
+  term_uk:
+    - value: "токен"
+      context: "загальний (auth token, API token, LLM token)"
+      preferred: true
+    - value: "маркер"
+      context: "формальна документація"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "template"
+  term_uk:
+    - value: "шаблон"
+      context: "загальний"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "environment variable"
+  term_uk:
+    - value: "змінна оточення"
+      context: "загальний"
+      preferred: true
+    - value: "змінна середовища"
+      context: "альтернативний"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "debugging"
+  term_uk:
+    - value: "налагодження"
+      context: "загальний, формальний"
+      preferred: true
+    - value: "дебагінг"
+      context: "розмовний"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "refactoring"
+  term_uk:
+    - value: "рефакторинг"
+      context: "загальний"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "linting"
+  term_uk:
+    - value: "лінтинг"
+      context: "загальний"
+      preferred: true
+    - value: "перевірка стилю коду"
+      context: "пояснювальний, для нетехнічної аудиторії"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "boilerplate"
+  term_uk:
+    - value: "шаблонний код"
+      context: "загальний"
+      preferred: true
+    - value: "бойлерплейт"
+      context: "розмовний"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "sandbox"
+  term_uk:
+    - value: "пісочниця"
+      context: "загальний"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "workflow"
+  term_uk:
+    - value: "воркфлов"
+      context: "розмовний"
+      preferred: false
+    - value: "робочий процес"
+      context: "формальний"
+      preferred: true
+    - value: "workflow"
+      context: "GitHub Actions workflow"
+      preferred: true
+      note: "В контексті GitHub Actions не перекладаємо"
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "open source"
+  term_uk:
+    - value: "відкритий код"
+      context: "загальний"
+      preferred: true
+    - value: "open source"
+      context: "як прикметник перед іменником"
+      preferred: true
+      note: "open-source проєкт, open-source ліцензія"
+  category: "general"
+  pos: "noun/adjective"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "CLI"
+  term_uk:
+    - value: "CLI"
+      context: "загальний"
+      preferred: true
+      note: "Command-Line Interface — не перекладаємо абревіатуру"
+    - value: "інтерфейс командного рядка"
+      context: "при першому згадуванні, пояснювальний"
+      preferred: true
+  abbreviation: "CLI"
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "CI/CD"
+  term_uk:
+    - value: "CI/CD"
+      context: "загальний"
+      preferred: true
+      note: "Continuous Integration / Continuous Delivery — не перекладаємо"
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "deploy"
+  term_uk:
+    - value: "розгортання"
+      context: "формальний, іменник"
+      preferred: true
+    - value: "розгорнути"
+      context: "дієслово"
+      preferred: true
+    - value: "деплой"
+      context: "розмовний"
+      preferred: false
+    - value: "задеплоїти"
+      context: "розмовне дієслово"
+      preferred: false
+  category: "general"
+  pos: "noun/verb"
+  sources:
+    - id: "microsoft-tbx"
+      value: "розгорнути"
+    - id: "community-dou"
+      value: "деплой"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "runtime"
+  term_uk:
+    - value: "середовище виконання"
+      context: "загальний (Node.js runtime, Python runtime)"
+      preferred: true
+    - value: "рантайм"
+      context: "розмовний"
+      preferred: false
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "prompt"
+  term_uk:
+    - value: "промпт"
+      context: "AI/LLM контекст"
+      preferred: true
+    - value: "запит"
+      context: "загальний, формальний"
+      preferred: false
+      note: "Може конфліктувати з 'request'"
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
+
+- term_en: "context window"
+  term_uk:
+    - value: "контекстне вікно"
+      context: "AI/LLM"
+      preferred: true
+  category: "general"
+  pos: "noun"
+  status: "approved"
+  added: "2026-04-10"
