@@ -1,0 +1,99 @@
+- en: cloud computing
+  uk: хмарні обчислення
+  status: review
+  category: cloud
+- en: cloud service
+  uk: хмарний сервіс
+  status: review
+  category: cloud
+  uk_alt:
+  - служба хмарних
+- en: cloud service broker
+  uk: брокер хмарних сервісів
+  status: review
+  category: cloud
+- en: cloud service partner
+  uk: партнер хмарних сервісів
+  status: review
+  category: cloud
+- en: container
+  uk: контейнер
+  status: review
+  category: cloud
+- en: edge computing
+  uk: периферійні обчислення
+  status: review
+  category: cloud
+  uk_alt:
+  - edge computing
+- en: empty container
+  uk: порожній контейнер
+  status: review
+  category: cloud
+- en: external cloud
+  uk: зовнішня хмара
+  status: review
+  category: cloud
+- en: fog computing
+  uk: туманні обчислення
+  status: review
+  category: cloud
+- en: iaas
+  uk: IaaS
+  status: review
+  category: cloud
+- en: integrated cloud service
+  uk: інтегроване управління хмарними сервісами
+  status: review
+  category: cloud
+- en: integrated cloud service management
+  uk: інтегроване управління хмарними сервісами
+  status: review
+  category: cloud
+- en: intel virtualization technology
+  uk: технологія віртуалізації intel
+  status: review
+  category: cloud
+- en: microservice
+  uk: мікросервіс
+  status: review
+  category: cloud
+- en: on-premises
+  uk: локальне розміщення
+  status: review
+  category: cloud
+- en: paas
+  uk: PaaS
+  status: review
+  category: cloud
+- en: saas
+  uk: SaaS
+  status: review
+  category: cloud
+- en: scalable
+  uk: масштабований
+  status: review
+  category: cloud
+- en: serverless
+  uk: серверлес
+  status: review
+  category: cloud
+  uk_alt:
+  - безсерверні обчислення
+- en: service mesh
+  uk: сервісна сітка
+  status: review
+  category: cloud
+  uk_alt:
+  - сервіс-меш
+- en: virtual machine
+  uk: віртуальна машина
+  status: review
+  category: cloud
+  uk_alt:
+  - VM
+  - віртуалка
+- en: vm
+  uk: віртуальна машина
+  status: review
+  category: cloud

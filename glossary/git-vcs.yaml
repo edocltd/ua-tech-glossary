@@ -1,257 +1,92 @@
-# Git та контроль версій — en ↔ uk
-# Джерела: Microsoft TBX, KDE PO, GNOME PO, community usage, власний досвід
-
-- term_en: "repository"
-  term_uk:
-    - value: "репозиторій"
-      context: "загальний"
-      preferred: true
-    - value: "репо"
-      context: "скорочений, розмовний"
-      preferred: false
-      note: "Широко вживається в усній та письмовій комунікації"
-    - value: "сховище"
-      context: "формальна документація, ДСТУ"
-      preferred: false
-      note: "Рідко вживається в IT-спільноті"
-  category: "git-vcs"
-  pos: "noun"
-  sources:
-    - id: "microsoft-tbx"
-      value: "сховище"
-    - id: "community-dou"
-      value: "репозиторій"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "commit"
-  term_uk:
-    - value: "коміт"
-      context: "загальний (іменник)"
-      preferred: true
-    - value: "комітити"
-      context: "дієслово, розмовний"
-      preferred: true
-    - value: "фіксація"
-      context: "формальна документація"
-      preferred: false
-  category: "git-vcs"
-  pos: "noun/verb"
-  sources:
-    - id: "community-dou"
-      value: "коміт"
-    - id: "microsoft-tbx"
-      value: "фіксація"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "branch"
-  term_uk:
-    - value: "гілка"
-      context: "загальний"
-      preferred: true
-  category: "git-vcs"
-  pos: "noun"
-  sources:
-    - id: "microsoft-tbx"
-      value: "гілка"
-    - id: "community-dou"
-      value: "гілка"
-    - id: "kde-po"
-      value: "гілка"
-  note: "Рідкісний випадок повного консенсусу між джерелами"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "merge"
-  term_uk:
-    - value: "мердж"
-      context: "розмовний, повсякденний"
-      preferred: false
-    - value: "злиття"
-      context: "формальний"
-      preferred: true
-    - value: "об'єднання"
-      context: "документація загального призначення"
-      preferred: false
-  category: "git-vcs"
-  pos: "noun/verb"
-  sources:
-    - id: "microsoft-tbx"
-      value: "злиття"
-    - id: "community-dou"
-      value: "мердж"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "pull request"
-  term_uk:
-    - value: "pull request"
-      context: "GitHub, загальний"
-      preferred: true
-      note: "Зберігаємо як GitHub-термін"
-    - value: "запит на злиття"
-      context: "GitLab (merge request), формальна документація"
-      preferred: false
-  abbreviation: "PR"
-  category: "git-vcs"
-  pos: "noun"
-  sources:
-    - id: "microsoft-tbx"
-      value: "запит на витяг"
-      note: "Дослівний переклад, не прижився"
-    - id: "community-dou"
-      value: "pull request"
-  decision: "docs/decisions/pull-request.md"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "fork"
-  term_uk:
-    - value: "форк"
-      context: "загальний"
-      preferred: true
-    - value: "відгалуження"
-      context: "формальна документація"
-      preferred: false
-  category: "git-vcs"
-  pos: "noun"
-  sources:
-    - id: "community-dou"
-      value: "форк"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "clone"
-  term_uk:
-    - value: "клонувати"
-      context: "дієслово"
-      preferred: true
-    - value: "клон"
-      context: "іменник"
-      preferred: true
-  category: "git-vcs"
-  pos: "verb/noun"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "checkout"
-  term_uk:
-    - value: "checkout"
-      context: "git-команда"
-      preferred: true
-      note: "Як команда — не перекладаємо"
-    - value: "перемикання"
-      context: "опис дії"
-      preferred: true
-      note: "Перемикання між гілками"
-  category: "git-vcs"
-  pos: "noun/verb"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "worktree"
-  term_uk:
-    - value: "робоче дерево"
-      context: "загальний"
-      preferred: true
-  category: "git-vcs"
-  pos: "noun"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "stash"
-  term_uk:
-    - value: "stash"
-      context: "git-команда"
-      preferred: true
-      note: "Як команда — не перекладаємо"
-    - value: "схованка"
-      context: "опис концепції"
-      preferred: true
-  category: "git-vcs"
-  pos: "noun/verb"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "rebase"
-  term_uk:
-    - value: "rebase"
-      context: "git-команда"
-      preferred: true
-      note: "Не перекладаємо"
-    - value: "перебазування"
-      context: "опис дії"
-      preferred: true
-  category: "git-vcs"
-  pos: "noun/verb"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "tag"
-  term_uk:
-    - value: "тег"
-      context: "загальний"
-      preferred: true
-    - value: "мітка"
-      context: "формальна документація"
-      preferred: false
-  category: "git-vcs"
-  pos: "noun"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "diff"
-  term_uk:
-    - value: "diff"
-      context: "git-команда, утиліта"
-      preferred: true
-    - value: "різниця"
-      context: "опис"
-      preferred: true
-  category: "git-vcs"
-  pos: "noun"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "hook"
-  term_uk:
-    - value: "хук"
-      context: "загальний IT-контекст (git hook, React hook)"
-      preferred: true
-    - value: "гачок"
-      context: "ДСТУ, формальна документація"
-      preferred: false
-      note: "Рідко вживається в IT-спільноті"
-    - value: "перехоплювач"
-      context: "в контексті HTTP interceptors"
-      preferred: false
-  category: "git-vcs"
-  pos: "noun"
-  sources:
-    - id: "microsoft-tbx"
-      value: "обробник"
-    - id: "kde-po"
-      value: "гачок"
-    - id: "community-dou"
-      value: "хук"
-  decision: "docs/decisions/hook.md"
-  status: "approved"
-  added: "2026-04-10"
-
-- term_en: "release"
-  term_uk:
-    - value: "реліз"
-      context: "випуск ПЗ"
-      preferred: true
-    - value: "випуск"
-      context: "формальна документація"
-      preferred: false
-    - value: "звільнення"
-      context: "memory release, resource release"
-      preferred: true
-      note: "Інший контекст — управління ресурсами"
-  category: "git-vcs"
-  pos: "noun"
-  status: "approved"
-  added: "2026-04-10"
+- en: branch
+  uk: гілка
+  status: approved
+  category: git-vcs
+- en: checkout
+  uk: checkout
+  uk_alt:
+  - перемикання
+  status: approved
+  category: git-vcs
+  context: git-команда — не перекладаємо
+- en: clone
+  uk: клонувати
+  status: approved
+  category: git-vcs
+- en: commit
+  uk: коміт
+  uk_alt:
+  - фіксація
+  status: approved
+  category: git-vcs
+- en: diff
+  uk: diff
+  uk_alt:
+  - різниця
+  status: approved
+  category: git-vcs
+  context: git-команда — не перекладаємо
+- en: fork
+  uk: форк
+  uk_alt:
+  - відгалуження
+  status: approved
+  category: git-vcs
+- en: hook
+  uk: хук
+  uk_alt:
+  - перехоплювач
+  - гачок
+  status: approved
+  category: git-vcs
+- en: merge
+  uk: мердж
+  uk_alt:
+  - злиття
+  - об'єднання
+  status: approved
+  category: git-vcs
+- en: pull request
+  uk: пул-реквест
+  uk_alt:
+  - PR
+  - запит на злиття
+  status: approved
+  category: git-vcs
+- en: rebase
+  uk: rebase
+  uk_alt:
+  - перебазування
+  status: approved
+  category: git-vcs
+  context: git-команда — не перекладаємо
+- en: release
+  uk: реліз
+  uk_alt:
+  - випуск
+  status: approved
+  category: git-vcs
+- en: repository
+  uk: репозиторій
+  uk_alt:
+  - репо
+  - сховище
+  status: approved
+  category: git-vcs
+- en: stash
+  uk: stash
+  uk_alt:
+  - схованка
+  status: approved
+  category: git-vcs
+  context: git-команда — не перекладаємо
+- en: tag
+  uk: тег
+  uk_alt:
+  - мітка
+  status: approved
+  category: git-vcs
+- en: worktree
+  uk: робоче дерево
+  status: approved
+  category: git-vcs

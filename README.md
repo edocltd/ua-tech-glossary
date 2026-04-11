@@ -1,370 +1,237 @@
-# ua-tech-glossary
-
-🌐 **Language / Мова:** [English](README.md) | [Українська](README.uk.md)
-
-🇺🇦 Open standardized IT glossary English ↔ Ukrainian.
-
-**Мета:** єдине джерело узгоджених перекладів IT-термінів для open-source проєктів, документації та локалізації ПЗ.
-
----
-
-## Проблема
-
-Кожен проєкт перекладає по-своєму:
-- "repository" → репозиторій / сховище / репо
-- "hook" → хук / гачок / перехоплювач
-- "deploy" → деплой / розгортання / розкатка
-- "pull request" → пул-реквест / запит на злиття / PR
-
-Немає єдиного місця де подивитись **узгоджений** переклад з обґрунтуванням вибору.
-
-## Як це працює
-
-```
-ДЖЕРЕЛА → ЗБІР → АНАЛІЗ → РЕЦЕНЗІЯ → ПУБЛІКАЦІЯ
-   ↓        ↓       ↓         ↓          ↓
- Microsoft  парсинг  порівн.   community  YAML/JSON
- KDE/GNOME  ручний   контекст  голосув.   веб-сайт
- Mozilla    import   варіанти  PR review  API
- ДСТУ                обґрунт.
-```
-
-### Принципи
-
-1. **Двосторонній** — en→uk І uk→en (шукаю "commit" → "коміт"; шукаю "коміт" → "commit")
-2. **Контекстно-залежний** — один термін може мати різні переклади залежно від контексту/ПЗ
-3. **Обґрунтований** — кожен вибір має пояснення ЧОМУ саме так
-4. **Відстежуваний** — кожен термін вказує джерела звідки взято варіанти
-5. **Машиночитабельний** — YAML/JSON для інтеграції в інші інструменти
+<p align="center">
+  <h1 align="center">🇺🇦 ua-tech-glossary</h1>
+  <p align="center">
+    <strong>Open English→Ukrainian IT terminology glossary</strong><br>
+    Відкритий англо-український глосарій IT-термінів
+  </p>
+  <p align="center">
+    <a href="README.uk.md">Українська</a> · 
+    <a href="#-how-to-use">Usage</a> · 
+    <a href="#-add-a-term">Add term</a> · 
+    <a href="#-report-a-mistake">Found an error?</a> · 
+    <a href="#-vote-on-translations">Vote</a>
+  </p>
+</p>
 
 ---
 
-## Структура проєкту
+**2980 terms** · **10 categories** · **YAML format** · **Living translations**
+
+Primary translation — how Ukrainian IT professionals actually speak (баг, деплой, коміт, фіча).
+Alternatives — formal standard variants (помилка, розгортання, фіксація, функціонал).
+
+---
+
+## 📖 How to use
+
+### For people — just browse
+
+Open the relevant file in `glossary/` and find the term:
+
+```yaml
+- en: firewall
+  uk: файрвол
+  uk_alt: [міжмережевий екран, брандмауер]
+  status: approved
+  category: security
+```
+
+### For developers — integrate into your project
+
+```bash
+# As a git submodule
+git submodule add https://github.com/edocltd/ua-tech-glossary.git glossary
+
+# Or just download a specific file
+curl -O https://raw.githubusercontent.com/edocltd/ua-tech-glossary/main/glossary/dev.yaml
+```
+
+**Python parsing:**
+```python
+import yaml
+
+with open('glossary/dev.yaml') as f:
+    terms = yaml.safe_load(f)
+
+lookup = {t['en']: t['uk'] for t in terms}
+print(lookup['deploy'])  # деплой
+```
+
+**JavaScript parsing:**
+```javascript
+import { readFileSync } from 'fs';
+import { parse } from 'yaml';
+
+const terms = parse(readFileSync('glossary/dev.yaml', 'utf8'));
+const lookup = Object.fromEntries(terms.map(t => [t.en, t.uk]));
+console.log(lookup['deploy']); // деплой
+```
+
+### Integration with other tools
+
+| Tool | How to integrate |
+|---|---|
+| **Software localization** | Import YAML → generate `.po`, `.json`, `.xliff` |
+| **IDE plugins** | Autocomplete translations from YAML files |
+| **CI/CD** | Validate translations in PRs via `scripts/validate.py` |
+| **Web app** | Serve YAML → JSON as a static REST API |
+
+---
+
+## ➕ Add a term
+
+> **Can't find a term? Add it in 2 minutes!**
+
+### Option 1: Via Issue (easiest)
+
+1. Open [New Issue](../../issues/new?template=new-term.md&labels=new-term)
+2. Fill in: EN term, your translation, category
+3. The community will review and add it
+
+### Option 2: Via Pull Request
+
+1. Fork the repository
+2. Add an entry to the appropriate `glossary/{category}.yaml`:
+   ```yaml
+   - en: your term
+     uk: your translation
+     status: review
+     category: dev
+   ```
+3. Create a PR explaining your translation choice
+
+**Rules:**
+- `en` — lowercase (except abbreviations: API, HTTP)
+- `uk` — living translation first, formal in `uk_alt`
+- `status: review` for new entries
+- One term = one entry (no duplicates)
+
+---
+
+## 🐛 Report a mistake
+
+> **Found an inaccurate translation? That's normal — the glossary is alive!**
+
+1. Open [New Issue](../../issues/new?template=fix-translation.md&labels=fix-translation)
+2. Specify: EN term, current UK translation, correct variant
+3. Or submit a PR with the fix directly
+
+Common issues:
+- ❌ Translation doesn't match the EN term (PDF parsing shift)
+- ❌ Formal translation instead of living (or vice versa)
+- ❌ Truncated translation
+- ❌ Irrelevant Multitran alternative
+
+---
+
+## 🗳 Vote on translations
+
+> **Disagree with a translation? Propose your variant!**
+
+### How voting works
+
+1. Find or create an [Issue with label `term-review`](../../issues?q=label:term-review)
+2. Propose your translation in a comment
+3. Vote 👍/👎 on other variants
+4. The variant with most support becomes `uk`, others → `uk_alt`
+
+### When to vote?
+
+- When multiple variants are equally valid (e.g., "репозиторій" vs "сховище" vs "репо")
+- When a living variant conflicts with the formal one
+- When a new term has no established translation yet
+
+**Statuses:**
+| Status | Meaning |
+|---|---|
+| `review` | New, needs community verification |
+| `approved` | Verified (Multitran or by vote) |
+| `deprecated` | Obsolete, replaced by another |
+
+---
+
+## 📁 Project structure
 
 ```
 ua-tech-glossary/
-├── README.md                    ← цей файл
-├── CONTRIBUTING.md              ← як додавати терміни
-├── METHODOLOGY.md               ← процедура аналізу
-├── LICENSE                      ← MIT
-│
-├── glossary/                    ← основний глосарій (YAML)
-│   ├── _schema.yaml             ← схема запису терміну
-│   ├── general.yaml             ← загальні IT-терміни (A-Z)
-│   ├── git-vcs.yaml             ← Git та контроль версій
-│   ├── web-frontend.yaml        ← веб та фронтенд
-│   ├── web-backend.yaml         ← бекенд та сервери
-│   ├── devops-ci.yaml           ← DevOps, CI/CD, інфраструктура
-│   ├── databases.yaml           ← бази даних
-│   ├── security.yaml            ← безпека та криптографія
-│   ├── ai-ml.yaml               ← AI, ML, data science
-│   ├── mobile.yaml              ← мобільна розробка
-│   └── ui-ux.yaml               ← інтерфейс та UX
-│
-├── sources/                     ← сирі дані з джерел
-│   ├── microsoft-tbx/           ← дамп Microsoft Terminology (.tbx)
-│   ├── kde-po/                  ← PO-файли KDE uk перекладу
-│   ├── gnome-po/                ← PO-файли GNOME uk перекладу
-│   ├── mozilla-po/              ← PO-файли Mozilla/Firefox uk
-│   ├── wikipedia/               ← терміни з uk.wikipedia.org
-│   ├── dstu/                    ← ДСТУ (якщо доступні)
-│   └── community/               ← ручні подачі від спільноти
-│
-├── scripts/                     ← інструменти обробки
-│   ├── parse_tbx.py             ← парсер Microsoft TBX → YAML
-│   ├── parse_po.py              ← парсер PO-файлів → YAML
-│   ├── merge_sources.py         ← злиття всіх джерел в один індекс
-│   ├── build_json.py            ← генерація JSON для API/npm
-│   ├── build_reverse.py         ← генерація uk→en зворотного індексу
-│   ├── stats.py                 ← статистика покриття
-│   └── validate_glossary.py     ← валідація YAML-схеми
-│
-├── dist/                        ← згенеровані файли для споживачів
-│   ├── glossary.json            ← повний глосарій (JSON)
-│   ├── glossary-reverse.json    ← uk→en зворотний
-│   ├── glossary-flat.csv        ← плоский CSV для Excel/Sheets
-│   └── glossary.tbx             ← TBX для CAT-інструментів
-│
-├── proposals/                   ← "стіл збору пропозицій"
-│   └── README.md                ← інструкція як подавати
-│
-└── docs/
-    ├── sources-registry.md      ← реєстр всіх джерел з URL
-    ├── analysis-template.md     ← шаблон аналізу нового терміну
-    ├── decisions/               ← рішення по спірних термінах
-    │   ├── hook.md              ← приклад: чому "хук" а не "гачок"
-    │   └── deploy.md
-    └── integration-guide.md     ← як підключити до свого проєкту
+├── glossary/
+│   ├── _schema.yaml          # Entry schema
+│   ├── general.yaml           # General terms (2102)
+│   ├── git-vcs.yaml           # Github terms (15)
+│   ├── dev.yaml               # Development, languages, patterns (316)
+│   ├── security.yaml          # Cybersecurity, cryptography (149)
+│   ├── hardware.yaml          # Hardware, memory, peripherals (107)
+│   ├── networking.yaml        # Networks, protocols (94)
+│   ├── ui-ux.yaml             # Interface, design (95)
+│   ├── databases.yaml         # Databases, SQL (64)
+│   ├── cloud.yaml             # Cloud, virtualization (22)
+│   ├── ai-ml.yaml             # AI, machine learning (18)
+│   └── devops-ci.yaml         # DevOps, CI/CD (13)
+├── docs/
+│   ├── sources.md             # Sources registry
+│   └── CONTRIBUTING.uk.md     # Contribution guide (Ukrainian)
+├── scripts/
+│   ├── verify_multitran.py    # Multitran verification
+│   └── scrape_multitran.py    # Multitran scraper (run locally)
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── new-term.md
+│       └── fix-translation.md
+├── README.md                  # This file (English)
+├── README.uk.md               # Ukrainian version
+├── CONTRIBUTING.md            # How to contribute (English)
+└── LICENSE
 ```
 
 ---
 
-## Формат запису терміну
+## 📊 Statistics
 
-```yaml
-# glossary/_schema.yaml — приклад одного запису
-- term_en: "pull request"
-  term_uk:
-    - value: "pull request"
-      context: "GitHub, загальний контекст"
-      preferred: true
-      note: "Зберігаємо як GitHub-термін, не перекладаємо"
-    - value: "запит на злиття"
-      context: "GitLab, формальна документація"
-      preferred: false
-      note: "GitLab офіційно використовує 'merge request'"
-  abbreviation: "PR"
-  category: "git-vcs"
-  pos: "noun"  # part of speech
-  sources:
-    - id: "microsoft-tbx"
-      value: "запит на витяг"
-      note: "Дослівний переклад, не прижився в спільноті"
-    - id: "kde-po"
-      value: "запит на злиття"
-    - id: "community-usage"
-      value: "pull request"
-      note: "Найпоширеніший варіант на DOU.ua та у повсякденному вжитку"
-  decision: "docs/decisions/pull-request.md"
-  related: ["merge request", "commit", "branch"]
-  added: "2026-04-10"
-  updated: "2026-04-10"
-  status: "approved"  # draft | review | approved | deprecated
-```
+| Category | Entries | Approved |
+|---|---|---|
+| general | 2102 | 943 |
+| dev | 316 | 48 |
+| security | 149 | 39 |
+| hardware | 107 | 44 |
+| ui-ux | 95 | 21 |
+| networking | 94 | 25 |
+| databases | 64 | 23 |
+| cloud | 22 | — |
+| ai-ml | 18 | — |
+| git-vcs | 15 | 15 |
+| devops-ci | 13 | — |
+| **Total** | **2995** | **1158** |
 
 ---
 
-## Джерела даних
+## 🏗 Sources
 
-### Автоматичні (парсинг)
+Full registry: [`docs/sources.md`](docs/sources.md)
 
-| Джерело | Формат | URL | Покриття |
-|---------|--------|-----|----------|
-| Microsoft Terminology | TBX | [learn.microsoft.com](https://learn.microsoft.com/en-us/globalization/reference/microsoft-language-resources) | ~15K термінів, uk є |
-| Microsoft Terminology (alt) | Search | [termic.me](https://termic.me) | Альтернативний пошук + VSCode strings |
-| KDE l10n uk | PO | [l10n.kde.org](https://l10n.kde.org/) | Кілька тисяч UI-рядків |
-| GNOME l10n uk | PO | [l10n.gnome.org](https://l10n.gnome.org/languages/uk/) | UI + документація |
-| Mozilla/Firefox uk | PO | [pontoon.mozilla.org](https://pontoon.mozilla.org/uk/) | Веб-терміни |
-| LibreOffice uk | PO | [translations.documentfoundation.org](https://translations.documentfoundation.org/) | Офісна термінологія |
-| Wikipedia uk | MediaWiki API | [uk.wikipedia.org](https://uk.wikipedia.org/) | Технічні статті |
+Primary: Microsoft Glossary (SNTT/Lviv Polytechnic), 2 cybersecurity dictionaries, naurok.com.ua, Lenovo Glossary, Wikipedia CS/Graphics/Video glossaries, awesome-developer-dictionary, Wiktionary.
 
-### Ручні / довідкові
-
-| Джерело | Тип | Примітка |
-|---------|-----|---------|
-| ДСТУ 2481:2006 | Стандарт | Інформаційні технології. Терміни та визначення |
-| ДСТУ ISO/IEC 2382 | Стандарт | Інформаційні технології. Словник |
-| SUM (Словник укр. мови) | Словник | [sum.in.ua](https://sum.in.ua/) |
-| Горох (IT-словник) | Спільнота | [goroh.pp.ua](https://goroh.pp.ua/) |
-| DOU.ua | Спільнота | Фактичне вживання в UA IT-спільноті |
-| Наші TRANSLATION_NOTES | Досвід | З проєктів claude-howto, repo-translator |
-
-### Стіл збору пропозицій (proposals/)
-
-Будь-хто може подати джерело через:
-1. **GitHub Issue** з тегом `source-proposal`
-2. **PR** до `proposals/` з описом джерела та посиланням
-3. Формат подачі:
-   ```yaml
-   source_name: "Назва джерела"
-   url: "https://..."
-   format: "TBX | PO | CSV | HTML | manual"
-   language_pair: "en-uk"
-   estimated_terms: 500
-   license: "MIT | CC-BY | public domain | unknown"
-   submitted_by: "@github-handle"
-   notes: "Короткий опис чому це корисне джерело"
-   ```
+Verification: [Multitran](https://www.multitran.com) EN→UK IT category (40k+ entries).
 
 ---
 
-## Процедура аналізу (METHODOLOGY.md)
+## 📜 License
 
-### Етап 1: Збір варіантів
-
-Для кожного терміну збираємо ВСІ знайдені переклади з усіх джерел:
-
-```
-"deploy" →
-  Microsoft TBX:     "розгорнути" (дієслово), "розгортання" (іменник)
-  KDE PO:            "розгортання"
-  GNOME PO:          "впровадження"
-  Mozilla:           "розгортання"
-  DOU.ua usage:      "деплой" (розмовний), "розгортання" (формальний)
-  Wikipedia:         "розгортання програмного забезпечення"
-```
-
-### Етап 2: Порівняльний аналіз
-
-Для кожного варіанту оцінюємо за критеріями:
-
-| Критерій | Вага | Опис |
-|----------|------|------|
-| Частота вживання | 30% | Наскільки поширений в UA IT-спільноті |
-| Точність | 25% | Наскільки точно передає значення |
-| Узгодженість | 20% | Чи збігається з іншими джерелами |
-| Природність | 15% | Чи звучить природно українською |
-| Стислість | 10% | Довжина відносно оригіналу |
-
-### Етап 3: Контекстне розгалуження
-
-Якщо термін має різні переклади залежно від контексту — фіксуємо ВСІ варіанти з позначкою контексту:
-
-```yaml
-- term_en: "release"
-  term_uk:
-    - value: "реліз"
-      context: "Випуск ПЗ (GitHub release, software release)"
-      preferred: true
-    - value: "випуск"
-      context: "Формальна документація, ДСТУ"
-      preferred: false
-    - value: "звільнення"
-      context: "Memory release, resource release"
-      preferred: true
-      note: "В контексті управління ресурсами/пам'яттю"
-```
-
-### Етап 4: Рецензія
-
-1. Автор створює PR з новим/оновленим записом
-2. Мінімум 1 рецензент затверджує
-3. Спірні терміни виносяться на голосування (GitHub Discussion)
-4. Рішення фіксується в `docs/decisions/{term}.md`
-
-### Етап 5: Публікація
-
-Після мерджу PR автоматично:
-1. Валідація YAML-схеми (CI)
-2. Генерація `dist/` файлів (JSON, CSV, TBX)
-3. Оновлення статистики покриття
-4. Публікація нової версії (npm/PyPI якщо достатньо зрілий)
+[MIT](LICENSE) — free to use, modify, and distribute.
 
 ---
 
-## Інтеграція
+## 🤝 How to contribute
 
-### Для repo-translator
+Details: [`CONTRIBUTING.md`](CONTRIBUTING.md) | [Українською](CONTRIBUTING.uk.md)
 
-```yaml
-# .repo-translator.yaml
-glossary: ua-tech-glossary/dist/glossary.json
-```
-
-### Для інших інструментів (JSON API)
-
-```json
-{
-  "term_en": "commit",
-  "term_uk": [
-    {"value": "коміт", "context": "загальний", "preferred": true},
-    {"value": "фіксація", "context": "формальний", "preferred": false}
-  ],
-  "category": "git-vcs",
-  "abbreviation": null
-}
-```
-
-### Як npm-пакет (майбутнє)
-
-```javascript
-import { lookup } from 'ua-tech-glossary';
-lookup('commit');        // → { preferred: "коміт", alternatives: ["фіксація"] }
-lookup('коміт', 'uk');   // → { en: "commit", category: "git-vcs" }
-```
-
-### Як Python-пакет (майбутнє)
-
-```python
-from ua_tech_glossary import glossary
-glossary.lookup("deploy")       # → {"preferred": "розгортання", ...}
-glossary.reverse("деплой")      # → {"en": "deploy", "note": "розмовний варіант"}
-```
+**In short:**
+1. 🐛 **Found an error** → [Issue](../../issues/new?labels=fix-translation)
+2. ➕ **Add a term** → [Issue](../../issues/new?labels=new-term) or PR
+3. 🗳 **Vote** → [Issues: term-review](../../issues?q=label:term-review)
+4. 💻 **Code/scripts** → PR with description
 
 ---
 
-## Брейншторм: додаткові ідеї
-
-### Автоматичний збір з open-source
-
-- **GitHub Search API** — шукати `.po` файли з `Language: uk` по великих репо
-- **Weblate API** — багато open-source проєктів використовують Weblate для перекладів
-- **Transifex/Crowdin** — публічні проєкти мають доступні переклади
-
-### Валідація через реальне вживання
-
-- **DOU.ua парсинг** — статті та коментарі як корпус реального вживання
-- **Stack Overflow uk** — питання/відповіді з перекладеною термінологією
-- **Telegram чати** (UA Dev, Python UA тощо) — фактичне вживання
-
-### Генерація
-
-- **Зворотний індекс** uk→en автоматично з основного
-- **Словник суфіксів/морфології** — "комітити" (дієслово від "коміт"), "задеплоїти"
-- **Frequency map** — які терміни найчастіше шукають (Google Trends UA)
-
-### Якість
-
-- **Consistency checker** — перевіряє чи в одному проєкті один термін перекладений однаково
-- **Conflict detector** — знаходить терміни де різні джерела суперечать один одному
-- **Coverage tracker** — які категорії добре покриті, які порожні
-
-### Спільнота
-
-- **GitHub Discussions** для голосування по спірних термінах
-- **Monthly digest** — нові/змінені терміни за місяць
-- **Badge** для проєктів: "Uses ua-tech-glossary"
-
----
-
-## Швидкий старт для контрибʼюторів
-
-```bash
-git clone https://github.com/edocltd/ua-tech-glossary.git
-cd ua-tech-glossary
-
-# Перевірити глосарій
-python scripts/validate_glossary.py
-
-# Додати термін — редагувати відповідний YAML в glossary/
-# Створити PR з описом джерел та обґрунтуванням
-```
-
----
-
-## Дорожня карта
-
-### v0.1.0 — Фундамент
-- [ ] Схема запису терміну (YAML)
-- [ ] 100 базових термінів з джерелами
-- [ ] Парсер Microsoft TBX
-- [ ] Валідація YAML
-- [ ] CI/CD пайплайн
-
-### v0.2.0 — Розширення
-- [ ] Парсер PO-файлів (KDE, GNOME, Mozilla)
-- [ ] 500+ термінів
-- [ ] Зворотний індекс uk→en
-- [ ] JSON + CSV дистрибуція
-
-### v0.3.0 — Інтеграція
-- [ ] npm-пакет
-- [ ] PyPI-пакет
-- [ ] Інтеграція з repo-translator
-- [ ] Веб-інтерфейс для пошуку
-
-### v1.0.0 — Зрілість
-- [ ] 2000+ термінів
-- [ ] REST API
-- [ ] Автоматичне оновлення з джерел
-- [ ] Consistency checker для зовнішніх проєктів
-
----
-
-## Ліцензія
-
-MIT — вільне використання, модифікація та розповсюдження.
-
----
-
-Створено [@edocltd](https://github.com/edocltd)
+<p align="center">
+  <sub>Built for the Ukrainian IT community 🇺🇦</sub>
+</p>

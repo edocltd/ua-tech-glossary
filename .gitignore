@@ -1,3 +1,6 @@
+# Raw data (not committed — large scraper/verification output)
+raw/
+
 # Python
 __pycache__/
 *.py[cod]
@@ -14,6 +17,3 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
-
-# Generated (rebuild with scripts)
-# dist/ — tracked for convenience, but can be regenerated
