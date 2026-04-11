@@ -1,0 +1,764 @@
+- en: access control
+  uk: контроль доступу
+  status: review
+  category: security
+  uk_alt:
+  - керування доступом
+- en: access token
+  uk: токен доступу
+  status: review
+  category: security
+- en: accidental threat
+  uk: випадкова загроза
+  status: review
+  category: security
+  uk_alt:
+  - непередбачувана
+- en: active attack
+  uk: активна атака
+  status: review
+  category: security
+- en: active threat
+  uk: активна загроза
+  status: approved
+  category: security
+- en: administrative security
+  uk: адміністративна безпека
+  status: review
+  category: security
+- en: advanced method of user authentication
+  uk: поліпшений метод автентифікації користувача
+  status: review
+  category: security
+  uk_alt:
+  - висунутий уперед
+  - поліпшений метод автентифікації, що
+- en: anticountermeasures
+  uk: контрпротидія
+  status: review
+  category: security
+- en: antivirus
+  uk: антивірус
+  status: approved
+  category: security
+  uk_alt:
+  - антивірусний
+- en: application security
+  uk: безпека застосунків
+  status: review
+  category: security
+- en: association security state
+  uk: стан захисту
+  status: review
+  category: security
+- en: attack
+  uk: атака
+  status: approved
+  category: security
+  uk_alt:
+  - напад
+  - наступ
+- en: attack object
+  uk: об’єкт атаки
+  status: review
+  category: security
+- en: attack subject
+  uk: суб’єкт атаки
+  status: review
+  category: security
+- en: attacker
+  uk: порушник
+  status: approved
+  category: security
+  uk_alt:
+  - нападник
+  - напасник
+  - атакуюча сторона
+- en: authentic
+  uk: автентичний
+  status: approved
+  category: security
+- en: authentication
+  uk: автентифікація
+  status: approved
+  category: security
+  uk_alt:
+  - засвідчення справжності
+- en: authenticator
+  uk: автентифікатор
+  status: approved
+  category: security
+  uk_alt:
+  - посвідчення
+- en: authenticity
+  uk: автентичність
+  status: approved
+  category: security
+  uk_alt:
+  - справжність
+  - достовірність
+- en: author
+  uk: автор
+  status: approved
+  category: security
+  uk_alt:
+  - письменник
+  - творець
+- en: authority
+  uk: влада
+  status: approved
+  uk_alt:
+  - організація з розподілу
+  - повноваження
+  - сфера компетенції
+  category: security
+- en: authorization
+  uk: авторизація
+  status: approved
+  category: security
+  uk_alt:
+  - уповноваження
+  - санкціонування
+  - доручення
+- en: block cipher modes of operation
+  uk: режим блочних шифрів
+  status: review
+  category: security
+  uk_alt:
+  - блочний шифр
+  - метод роботи
+- en: boot virus
+  uk: завантажувальний вірус
+  status: approved
+  category: security
+- en: botnet
+  uk: ботнет
+  status: review
+  category: security
+- en: breach
+  uk: злам
+  status: review
+  category: security
+- en: brute-force attack
+  uk: атака перебором
+  status: review
+  category: security
+- en: buffer overflow
+  uk: переповнення буфера
+  status: review
+  category: security
+- en: carrier password code
+  uk: носій кодів
+  status: review
+  category: security
+- en: certificate
+  uk: сертифікат
+  status: approved
+  uk_alt:
+  - сертифікат, посвідка
+  - посвідка
+  - посвідчення
+  category: security
+- en: certificate of authenticity
+  uk: сертифікат автентичності
+  status: approved
+  category: security
+  uk_alt:
+  - сертифікат дійсності
+- en: check authenticity with structura redundancy
+  uk: контроль достовірності структурною надлишковістю
+  status: review
+  category: security
+  uk_alt:
+  - контроль достовірност
+- en: cipher
+  uk: шифр
+  status: approved
+  category: security
+  uk_alt:
+  - шифрувати
+  - вираховувати
+- en: ciphertext
+  uk: шифртекст
+  status: review
+  category: security
+  uk_alt:
+  - шифрований текст
+  - зашифрований текст
+- en: combiner virus
+  uk: комбінований вірус
+  status: review
+  category: security
+- en: computationally cryptosecurity
+  uk: практична криптостійкість
+  status: review
+  category: security
+- en: computer virus
+  uk: комп'ютерний вірус
+  status: approved
+  category: security
+  uk_alt:
+  - комп’ютерний вірус
+- en: corporate information security policy
+  uk: корпоративна політика інформаційної безпеки
+  status: review
+  category: security
+  uk_alt:
+  - корпоративна політика
+- en: covert threat
+  uk: загроза прихована
+  status: review
+  category: security
+  uk_alt:
+  - прихована погроза
+- en: cross-site scripting
+  uk: XSS
+  status: review
+  category: security
+  uk_alt:
+  - міжсайтовий скриптинг
+- en: cryptanalytical attack
+  uk: криптоаналітична атака
+  status: review
+  category: security
+- en: cryptogram
+  uk: криптограма
+  status: approved
+  category: security
+  uk_alt:
+  - тайнопис
+  - шифроване повідомлення
+- en: cryptographer
+  uk: криптограф
+  status: review
+  category: security
+- en: cryptographically protected data
+  uk: зашифровані дані
+  status: review
+  category: security
+  uk_alt:
+  - захищати дані
+- en: cryptography
+  uk: криптографія
+  status: approved
+  category: security
+  uk_alt:
+  - тайнопис
+- en: cryptonym
+  uk: криптонім
+  status: review
+  category: security
+- en: cryptoperiod
+  uk: криптоперіод
+  status: approved
+  category: security
+- en: cryptosecurity
+  uk: криптостійкість
+  status: review
+  category: security
+- en: cryptosystem
+  uk: криптосистема
+  status: approved
+  category: security
+- en: csrf
+  uk: CSRF
+  status: review
+  category: security
+  uk_alt:
+  - міжсайтова підробка запитів
+- en: cybersecurity
+  uk: кібербезпека
+  status: review
+  category: security
+- en: decipherement
+  uk: розшифровування
+  status: review
+  category: security
+- en: decrypt
+  uk: розшифрувати
+  status: review
+  category: security
+  uk_alt:
+  - дешифрувати
+- en: decryption
+  uk: розшифрування
+  status: approved
+  uk_alt:
+  - дешифрування
+  - розшифровування
+  category: security
+- en: denial of service
+  uk: відмова в обслуговуванні
+  status: review
+  category: security
+- en: dictionary attack
+  uk: словникова атака
+  status: review
+  uk_alt:
+  - підбор за словником
+  - добір пароля за словником
+  category: security
+- en: differentiation user authority
+  uk: розмежування повноважень користувачів
+  status: review
+  category: security
+- en: digital certificate
+  uk: цифровий сертифікат
+  status: review
+  category: security
+- en: digital encryption of language information
+  uk: цифрове шифрування
+  status: review
+  category: security
+- en: document identification and authentication
+  uk: ідентифікування
+  status: review
+  category: security
+- en: economy security
+  uk: економічна безпека
+  status: review
+  category: security
+- en: electronic attack
+  uk: електронна атака
+  status: review
+  category: security
+  uk_alt:
+  - активне радіоелектронне заглушення
+- en: enciphered data
+  uk: зашифровані дані
+  status: review
+  category: security
+- en: encipherer
+  uk: комерційний шифратор
+  status: review
+  category: security
+- en: encipherment
+  uk: шифрування
+  status: approved
+  category: security
+- en: encrypt
+  uk: зашифрувати
+  status: review
+  category: security
+- en: encryption
+  uk: шифрування
+  status: approved
+  category: security
+  uk_alt:
+  - кодування
+- en: encryption key
+  uk: ключ шифрування
+  status: review
+  category: security
+- en: ethical hacking
+  uk: етичний хакінг
+  status: review
+  category: security
+- en: exhaustive attack
+  uk: атака методом перебору
+  status: review
+  category: security
+  uk_alt:
+  - атака методом
+- en: exploit
+  uk: експлойт
+  status: review
+  category: security
+- en: false attack object
+  uk: хибний об'єкт атаки
+  status: review
+  category: security
+- en: file protection security
+  uk: захист файла
+  status: review
+  category: security
+  uk_alt:
+  - атрибути захисту
+  - захист файлу
+- en: firewall
+  uk: файрвол
+  status: approved
+  category: security
+  uk_alt:
+  - міжмережевий екран
+  - брандмауер
+  - файервол
+- en: generally, internet security
+  uk: безпека в інтернеті
+  status: review
+  category: security
+- en: global attack
+  uk: глобальна атака
+  status: review
+  category: security
+- en: hash addressing
+  uk: адресація з хешуванням
+  status: review
+  category: security
+  uk_alt:
+  - геш-адресування
+- en: infosecurity
+  uk: інформаційний захист
+  status: review
+  category: security
+  uk_alt:
+  - інформаційний захистя
+- en: intrasegment attack
+  uk: внутрішньосегментна атака
+  status: review
+  category: security
+- en: intrusion
+  uk: вторгнення
+  status: approved
+  category: security
+- en: ipsec
+  uk: правило ipsec
+  status: review
+  category: security
+- en: jwt
+  uk: JWT
+  status: review
+  category: security
+- en: key-encryption-key
+  uk: ключ шифрування
+  status: review
+  category: security
+- en: large-scale attack
+  uk: великомасштабна атака
+  status: review
+  category: security
+  uk_alt:
+  - широкомасштабна
+  - великий масштаб
+- en: license certificate
+  uk: ліцензійний сертифікат
+  status: review
+  category: security
+- en: local attack
+  uk: локальна атака
+  status: review
+  category: security
+- en: long attack
+  uk: довготривала атака
+  status: review
+  category: security
+  uk_alt:
+  - довгий строк
+- en: military security
+  uk: воєнна безпека
+  status: approved
+  category: security
+- en: multi-factor authentication
+  uk: MFA
+  status: review
+  category: security
+  uk_alt:
+  - багатофакторна автентифікація
+- en: national security
+  uk: національна безпека
+  status: approved
+  category: security
+  uk_alt:
+  - державна безпека
+  - безпека країни
+- en: oauth
+  uk: OAuth
+  status: review
+  category: security
+- en: old password
+  uk: старий пароль
+  status: review
+  category: security
+- en: parasitic virus
+  uk: паразитичний вірус
+  status: review
+  category: security
+- en: passive attack
+  uk: пасивна атака
+  status: review
+  category: security
+- en: password
+  uk: пароль
+  status: approved
+  category: security
+  uk_alt:
+  - пароль, гасло
+  - код ідентифікації
+  - пропуск
+- en: password code
+  uk: код пароля
+  status: review
+  category: security
+  uk_alt:
+  - код ідентифікації
+- en: password protection
+  uk: захист паролем
+  status: approved
+  category: security
+  uk_alt:
+  - за допомогою пароля
+- en: penetration
+  uk: проникнення
+  status: approved
+  category: security
+  uk_alt:
+  - проникливість
+  - глибина проникнення
+- en: penetration testing
+  uk: тестування на проникнення
+  status: review
+  uk_alt:
+  - тестування на проникнення
+  - тестування на
+  - тест на
+  category: security
+- en: phishing
+  uk: фішинг
+  status: approved
+  category: security
+- en: phisical security
+  uk: фізичний захист
+  status: review
+  category: security
+- en: pki
+  uk: PKI
+  status: review
+  category: security
+  uk_alt:
+  - інфраструктура відкритих ключів
+- en: ransomware
+  uk: шифрувальник-вимагач
+  status: review
+  category: security
+  uk_alt:
+  - рансомвер
+  - програма-вимагач
+- en: resident virus
+  uk: резидентний вірус
+  status: review
+  category: security
+- en: resistance to cryptoanalysis
+  uk: криптостійкість
+  status: review
+  category: security
+- en: saml
+  uk: SAML
+  status: review
+  category: security
+- en: sandbox
+  uk: пісочниця
+  status: review
+  category: security
+  uk_alt:
+  - сендбокс
+- en: save password
+  uk: зберегти пароль
+  status: review
+  category: security
+- en: security
+  uk: безпека
+  status: approved
+  category: security
+  uk_alt:
+  - секʼюріті
+  - безпечність
+  - надійність
+- en: security category
+  uk: категорії безпеки
+  status: review
+  category: security
+- en: security controls
+  uk: контроль безпеки
+  status: review
+  category: security
+- en: security descriptor
+  uk: дескриптор безпеки
+  status: approved
+  category: security
+  uk_alt:
+  - дескриптор захисту
+- en: security exchange
+  uk: захист обміну
+  status: review
+  category: security
+- en: security mechanism
+  uk: механізм захисту
+  status: review
+  category: security
+  uk_alt:
+  - механізми захисту
+- en: security state
+  uk: стан захисту
+  status: review
+  category: security
+- en: security strategy
+  uk: стратегія захисту
+  status: review
+  category: security
+- en: security subject
+  uk: суб’єкт безпеки
+  status: review
+  category: security
+  uk_alt:
+  - суб'єкт безпеки
+- en: security system attack
+  uk: атака на систему безпеки
+  status: review
+  category: security
+- en: set password
+  uk: установити пароль
+  status: review
+  category: security
+- en: single sign-on
+  uk: SSO
+  status: review
+  category: security
+  uk_alt:
+  - єдиний вхід
+- en: spoof
+  uk: фальсифікувати
+  status: review
+  category: security
+- en: spoofing
+  uk: спуфінг
+  status: review
+  category: security
+- en: sql injection
+  uk: SQL-ін'єкція
+  status: review
+  category: security
+- en: ssl
+  uk: SSL
+  status: review
+  category: security
+- en: steganography
+  uk: стеганографія
+  status: review
+  category: security
+  uk_alt:
+  - маскування інформації
+- en: system approach to information security
+  uk: системний підхід до інформаційної безпеки
+  status: review
+  category: security
+  uk_alt:
+  - '"кому ..." "'
+- en: system security
+  uk: захист системи
+  status: approved
+  category: security
+- en: system security object
+  uk: об'єкт системи
+  status: review
+  category: security
+  uk_alt:
+  - захист системи
+- en: threat analysis
+  uk: аналізування загроз
+  status: review
+  category: security
+  uk_alt:
+  - аналіз загрози
+  - аналіз сил і засобів супротивника
+- en: threat category
+  uk: категорія загрози
+  status: review
+  category: security
+- en: tls
+  uk: TLS
+  status: review
+  category: security
+- en: trojan
+  uk: троян
+  status: review
+  category: security
+- en: trojan horse
+  uk: троянський кінь
+  status: approved
+  category: security
+  uk_alt:
+  - троянська програма, троян
+- en: two-factor authentication
+  uk: двофакторна автентифікація
+  status: review
+  category: security
+  uk_alt:
+  - двофакторна автентифікація
+- en: unauthorized operation
+  uk: несанкціонована операція
+  status: approved
+  category: security
+  uk_alt:
+  - несанкціонований політ
+- en: unconditional attack
+  uk: безумовна атака
+  status: review
+  category: security
+- en: unintentional threat
+  uk: випадкова загроза
+  status: review
+  category: security
+- en: virus
+  uk: вірус
+  status: approved
+  uk_alt:
+  - комп'ютерний вірус
+  category: security
+- en: virus detection
+  uk: виявлення вірусів
+  status: review
+  category: security
+- en: virus interaction
+  uk: взаємодія вірусів
+  status: review
+  category: security
+- en: virus protection
+  uk: захист від вірусів
+  status: review
+  category: security
+- en: virus scanner
+  uk: програма пошуку вірусів
+  status: review
+  category: security
+  uk_alt:
+  - сканер вірусів
+- en: virus signature
+  uk: сигнатура вірусу
+  status: review
+  category: security
+- en: virus-like
+  uk: вірусоподібний
+  status: approved
+  category: security
+- en: voice security
+  uk: захист мовного зв'язку
+  status: review
+  category: security
+  uk_alt:
+  - захист мовно
+- en: vulnerability
+  uk: вразливість
+  status: approved
+  category: security
+  uk_alt:
+  - уразливість
+  - ранимість
+- en: vulnerability of information exchange network
+  uk: вразливість мережі обміну
+  status: review
+  category: security
+  uk_alt:
+  - уразливі місця
+- en: xss
+  uk: XSS
+  status: review
+  category: security
+  uk_alt:
+  - міжсайтовий скриптинг
+  - XSS (міжсайтовий скриптинг)
+- en: zero trust
+  uk: Zero Trust
+  status: review
+  category: security
+  uk_alt:
+  - нульова довіра

@@ -1,0 +1,474 @@
+- en: accessibility testing
+  uk: тестування доступності
+  status: review
+  category: ui-ux
+- en: active window
+  uk: активне вікно
+  status: approved
+  uk_alt:
+  - поточне вікно
+  category: ui-ux
+- en: adaptive design
+  uk: адаптивний дизайн
+  status: review
+  category: ui-ux
+- en: alignment buttons
+  uk: кнопки вирівнювання
+  status: review
+  category: ui-ux
+  uk_alt:
+  - розташування в одну лінію
+- en: animated buttons
+  uk: живі кнопки
+  status: review
+  category: ui-ux
+- en: arrange icons
+  uk: упорядкувати значки
+  status: review
+  category: ui-ux
+- en: bold button
+  uk: кнопка погрублення
+  status: review
+  category: ui-ux
+- en: button
+  uk: кнопка
+  status: approved
+  category: ui-ux
+- en: button bar
+  uk: панель кнопок
+  status: review
+  category: ui-ux
+- en: button icon
+  uk: значок кнопки
+  status: review
+  category: ui-ux
+- en: button image
+  uk: малюнок на кнопці
+  status: review
+  category: ui-ux
+- en: change icon
+  uk: змінити значок
+  status: review
+  category: ui-ux
+- en: character font
+  uk: шрифт знаків
+  status: review
+  category: ui-ux
+- en: checkbox
+  uk: чекбокс
+  status: review
+  category: ui-ux
+  uk_alt:
+  - прапорець
+  - поле позначки
+  - кнопка з незалежною фіксацією
+- en: child menu
+  uk: дочірнє меню
+  status: review
+  category: ui-ux
+- en: choose font
+  uk: вибрати шрифт
+  status: review
+  category: ui-ux
+- en: clear a checkbox
+  uk: зняти позначку
+  status: review
+  category: ui-ux
+- en: command button
+  uk: командна кнопка
+  status: review
+  category: ui-ux
+- en: contextual menu
+  uk: контекстне меню
+  status: approved
+  category: ui-ux
+- en: control menu
+  uk: меню керування
+  status: review
+  category: ui-ux
+- en: control panel
+  uk: панель керування
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - панель управління
+  - пульт управління
+  - приладова панель
+- en: cross platform fonts
+  uk: міжплатформні шрифти
+  status: review
+  category: ui-ux
+- en: dashboard
+  uk: дашборд
+  status: review
+  category: ui-ux
+  uk_alt:
+  - панель моніторингу
+  - інформаційна панель
+- en: default button
+  uk: усталена кнопка
+  status: review
+  category: ui-ux
+  uk_alt:
+  - кнопка за замовчуванням
+- en: dialog
+  uk: діалогове вікно
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - діалог
+  - бесіда
+  - спілкування
+- en: dialog box
+  uk: діалогове вікно
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - діалогове віконце
+- en: dialog box title
+  uk: назва діалогового вікна
+  status: review
+  category: ui-ux
+  uk_alt:
+  - діалогове вікно
+- en: document icon
+  uk: значок документа
+  status: review
+  category: ui-ux
+  uk_alt:
+  - образ документа
+- en: document window
+  uk: вікно документа
+  status: review
+  category: ui-ux
+- en: double-byte font
+  uk: двобайтовий шрифт
+  status: review
+  category: ui-ux
+- en: drop-down menu
+  uk: спадне меню
+  status: review
+  category: ui-ux
+  uk_alt:
+  - розкривне меню
+- en: dropdown box
+  uk: спадне поле
+  status: review
+  category: ui-ux
+- en: expand icon
+  uk: значок розгортання
+  status: review
+  category: ui-ux
+- en: file layout
+  uk: структура файла
+  status: review
+  category: ui-ux
+  uk_alt:
+  - розміщення файлу
+  - опис структури файлу
+- en: fit to window
+  uk: вписати у вікно
+  status: review
+  category: ui-ux
+- en: floating window
+  uk: рухоме вікно
+  status: review
+  category: ui-ux
+- en: folder icon
+  uk: значок теки, значок папки
+  status: review
+  category: ui-ux
+  uk_alt:
+  - відображення теки для паперів
+- en: font
+  uk: шрифт
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - сімейство шрифтів
+- en: font color
+  uk: колір шрифту
+  status: review
+  category: ui-ux
+- en: font name
+  uk: назва шрифту
+  status: review
+  category: ui-ux
+- en: font size
+  uk: розмір шрифту
+  status: review
+  category: ui-ux
+  uk_alt:
+  - розміри шрифту
+- en: font smoothing
+  uk: згладжування шрифту
+  status: review
+  category: ui-ux
+- en: fontware
+  uk: шрифтове забезпечення
+  status: review
+  category: ui-ux
+  uk_alt:
+  - комплект шрифтів
+- en: formatting buttons
+  uk: кнопки форматування
+  status: review
+  category: ui-ux
+- en: formatting toolbar
+  uk: панель форматування
+  status: review
+  category: ui-ux
+- en: help button
+  uk: кнопка довідки
+  status: review
+  category: ui-ux
+- en: horizontal scroll
+  uk: горизонтальне протягання
+  status: review
+  category: ui-ux
+- en: icon
+  uk: іконка
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - піктограма
+  - значок
+  - ікона
+- en: inactive window
+  uk: неактивне вікно
+  status: review
+  category: ui-ux
+- en: large icon
+  uk: великі значки
+  status: review
+  category: ui-ux
+- en: layout
+  uk: лейаут
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - макет
+  - розташування
+  - макетування, розташування
+- en: line up icons
+  uk: вирівнювати значки
+  status: review
+  category: ui-ux
+- en: loadable font
+  uk: завантажуваний шрифт
+  status: review
+  category: ui-ux
+  uk_alt:
+  - шрифт, що завантажується
+- en: maintenance panel
+  uk: панель технічного обслуговування
+  status: review
+  category: ui-ux
+  uk_alt:
+  - панель технічного
+- en: maximized window
+  uk: розгорнуте вікно
+  status: review
+  category: ui-ux
+  uk_alt:
+  - повноекранне вікно
+- en: menu
+  uk: меню
+  status: approved
+  category: ui-ux
+- en: menu bar
+  uk: смуга меню
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - рядок меню
+  - лінійка меню
+  - зона заголовків меню
+- en: menu button
+  uk: кнопка меню
+  status: approved
+  category: ui-ux
+- en: menu item
+  uk: пункт меню
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - ім'я меню
+  - елемент меню
+- en: menu name
+  uk: назва меню
+  status: review
+  category: ui-ux
+- en: menu title
+  uk: заголовок меню
+  status: review
+  category: ui-ux
+- en: minimize button
+  uk: кнопка згортання вікна
+  status: review
+  category: ui-ux
+- en: more windows
+  uk: більше вікон
+  status: review
+  category: ui-ux
+- en: non-proportional font
+  uk: непропорційний шрифт
+  status: review
+  category: ui-ux
+- en: overlapping windows
+  uk: накладання вікон
+  status: review
+  category: ui-ux
+- en: palette window
+  uk: вікно палітри
+  status: review
+  category: ui-ux
+- en: panel
+  uk: панель
+  status: approved
+  category: ui-ux
+- en: primary window
+  uk: головне вікно
+  status: review
+  category: ui-ux
+- en: radiobutton
+  uk: перемикач
+  status: review
+  category: ui-ux
+- en: reduce icon
+  uk: значок зменшення
+  status: review
+  category: ui-ux
+- en: responsive design
+  uk: адаптивний дизайн
+  status: review
+  category: ui-ux
+  uk_alt:
+  - responsive
+- en: restore button
+  uk: кнопка відновити
+  status: review
+  category: ui-ux
+- en: scalable font
+  uk: масштабований шрифт
+  status: review
+  category: ui-ux
+- en: scroll
+  uk: скрол
+  status: review
+  category: ui-ux
+  uk_alt:
+  - прокрутка
+  - протягати, проглядати
+- en: scroll arrow
+  uk: стрілка протягання
+  status: review
+  category: ui-ux
+- en: scrolling text
+  uk: протягування тексту
+  status: review
+  category: ui-ux
+  uk_alt:
+  - звиватися як згорток, скочуватися, як згорток
+- en: select a menu
+  uk: вибрати меню
+  status: review
+  category: ui-ux
+- en: select an option button
+  uk: вибрати перемикач
+  status: review
+  category: ui-ux
+  uk_alt:
+  - вибирати один із варіантів
+- en: shortcut icon
+  uk: значок ярлика
+  status: review
+  category: ui-ux
+- en: shortcut menu
+  uk: контекстне меню
+  status: review
+  category: ui-ux
+  uk_alt:
+  - меню швидкого виклику
+- en: start button
+  uk: кнопка старт
+  status: review
+  category: ui-ux
+  uk_alt:
+  - стартова кнопка
+  - кнопка "пуск"
+- en: start menu
+  uk: меню старт
+  status: review
+  category: ui-ux
+  uk_alt:
+  - меню "пуск"
+- en: submenu
+  uk: підменю
+  status: approved
+  category: ui-ux
+- en: taskbar button
+  uk: кнопка панелі завдань
+  status: review
+  category: ui-ux
+  uk_alt:
+  - панель задач
+  - панель завдань
+- en: toolbar
+  uk: тулбар
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - панель інструментів
+  - пенал
+- en: ui
+  uk: інтерфейс користувача
+  status: review
+  category: ui-ux
+- en: user interface
+  uk: інтерфейс користувача
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - UI
+  - користувацький інтерфейс
+- en: ux
+  uk: UX
+  status: review
+  category: ui-ux
+  uk_alt:
+  - досвід користувача
+- en: viewport
+  uk: в'юпорт
+  status: review
+  category: ui-ux
+  uk_alt:
+  - область перегляду
+- en: window
+  uk: вікно
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - віконце
+- en: window border
+  uk: межа вікна
+  status: approved
+  category: ui-ux
+  uk_alt:
+  - рамка вікна
+- en: window corner
+  uk: кут вікна
+  status: approved
+  category: ui-ux
+- en: window size
+  uk: розмір вікна
+  status: approved
+  category: ui-ux
+- en: window title
+  uk: заголовок вікна
+  status: review
+  category: ui-ux
+- en: wrap to window
+  uk: вмістити у вікно
+  status: review
+  category: ui-ux

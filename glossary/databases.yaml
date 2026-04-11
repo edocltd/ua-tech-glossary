@@ -1,0 +1,339 @@
+- en: access control field
+  uk: поле керування
+  status: review
+  category: databases
+- en: acid
+  uk: ACID
+  status: review
+  category: databases
+  uk_alt:
+  - атомарність, узгодженість, ізольованість, довговічність
+- en: activation record
+  uk: запис активації
+  status: approved
+  category: databases
+- en: advantages of in-database analytics
+  uk: переваги аналітики в базі даних
+  status: review
+  category: databases
+- en: business intelligence
+  uk: бізнес-аналітика
+  status: review
+  category: databases
+- en: camera-recorder
+  uk: відеокамера
+  status: approved
+  category: databases
+  uk_alt:
+  - фотоапарат
+  - кіноапарат
+  - кінокамера
+- en: connection pool
+  uk: пул з'єднань
+  status: review
+  category: databases
+- en: conversion table
+  uk: таблиця перетворення
+  status: approved
+  category: databases
+  uk_alt:
+  - таблиця перерахунку
+  - таблиця перекодування
+- en: crosstab query
+  uk: перехресний запит
+  status: approved
+  category: databases
+- en: current record
+  uk: поточний запис
+  status: approved
+  category: databases
+  uk_alt:
+  - поточний облік
+- en: cursor
+  uk: курсор
+  status: approved
+  category: databases
+  uk_alt:
+  - покажчик
+  - мітка
+- en: custom group field
+  uk: поле налаштовуваної групи
+  status: review
+  category: databases
+- en: data analytics
+  uk: аналітика даних
+  status: review
+  category: databases
+- en: data lake
+  uk: озеро даних
+  status: review
+  category: databases
+  uk_alt:
+  - data lake
+- en: data pipeline
+  uk: пайплайн даних
+  status: review
+  category: databases
+  uk_alt:
+  - конвеєр даних
+- en: data record
+  uk: запис даних
+  status: review
+  category: databases
+  uk_alt:
+  - запис дані
+  - інформаційний запис
+  - записування даних
+- en: data table
+  uk: таблиця даних
+  status: review
+  category: databases
+- en: data warehouse
+  uk: сховище даних
+  status: review
+  category: databases
+  uk_alt:
+  - data warehouse
+- en: database
+  uk: база даних
+  status: approved
+  category: databases
+  uk_alt:
+  - бд
+  - банк даних
+  - масив даних
+- en: database analyst
+  uk: аналітик бази даних
+  status: review
+  category: databases
+  uk_alt:
+  - банк даних
+  - база даних
+- en: database control
+  uk: керування базою даних
+  status: review
+  category: databases
+  uk_alt:
+  - керування даними
+  - керування базами
+- en: database controller
+  uk: контролер бази даних
+  status: review
+  category: databases
+  uk_alt:
+  - банк даних
+  - база даних
+  - контролер бази
+- en: database file
+  uk: файл бази даних
+  status: approved
+  category: databases
+  uk_alt:
+  - картотека даних
+  - тека даних
+- en: database integrity
+  uk: цілісність бази даних
+  status: review
+  category: databases
+  uk_alt:
+  - цілісність бази даних
+  - цілісність даних
+  - цілісність бази
+- en: database window
+  uk: вікно бази даних
+  status: review
+  category: databases
+  uk_alt:
+  - банк даних
+  - база даних
+- en: etl
+  uk: ETL
+  status: review
+  category: databases
+  uk_alt:
+  - витяг-перетворення-завантаження
+- en: field
+  uk: поле
+  status: approved
+  category: databases
+- en: field button
+  uk: кнопка поля
+  status: approved
+  category: databases
+- en: field detector
+  uk: виявник поля
+  status: review
+  category: databases
+- en: field list
+  uk: список полів
+  status: approved
+  category: databases
+- en: field name
+  uk: назва поля
+  status: review
+  category: databases
+- en: field value
+  uk: значення поля
+  status: review
+  category: databases
+- en: form field
+  uk: поле форми
+  status: review
+  category: databases
+- en: graph database
+  uk: графова бд
+  status: review
+  category: databases
+  uk_alt:
+  - графова база даних
+- en: help index
+  uk: покажчик довідки
+  status: review
+  category: databases
+- en: in-database analytics
+  uk: аналітика в базі даних
+  status: review
+  category: databases
+- en: index (database)
+  uk: індекс бази даних
+  status: review
+  category: databases
+- en: join
+  uk: джойн
+  status: approved
+  category: databases
+  uk_alt:
+  - з'єднання
+  - точка з'єднання
+  - лінія з'єднання
+- en: kerning table
+  uk: таблиця кернінґа
+  status: review
+  category: databases
+- en: knowledge discovery in databases
+  uk: виявлення знань у базах даних
+  status: review
+  category: databases
+- en: layout table
+  uk: макетна таблиця
+  status: approved
+  category: databases
+- en: linked table
+  uk: приєднана таблиця
+  status: review
+  category: databases
+- en: master record
+  uk: головний запис
+  status: review
+  category: databases
+  uk_alt:
+  - основний запис
+- en: orm
+  uk: ORM
+  status: review
+  category: databases
+  uk_alt:
+  - об'єктно-реляційне відображення
+  - ORM (об'єктно-реляційне відображення)
+- en: page field
+  uk: поле сторінки
+  status: review
+  category: databases
+- en: pivottable list
+  uk: список зведеної таблиці
+  status: review
+  category: databases
+- en: pivottable view
+  uk: перегляд зведеної таблиці
+  status: review
+  category: databases
+  uk_alt:
+  - режим зведеної таблиці
+- en: primary index
+  uk: первинний індекс
+  status: review
+  category: databases
+- en: primary key
+  uk: первинний ключ
+  status: approved
+  category: databases
+  uk_alt:
+  - PK
+- en: query
+  uk: запит
+  status: approved
+  category: databases
+  uk_alt:
+  - квері
+  - сумнів
+  - питання
+- en: query language
+  uk: мова запитів
+  status: review
+  category: databases
+- en: record
+  uk: запис
+  status: approved
+  category: databases
+  uk_alt:
+  - рекорд
+  - письмова згадка
+- en: record source
+  uk: джерело запису
+  status: review
+  category: databases
+  uk_alt:
+  - джерело записів
+- en: recordset
+  uk: набір записів
+  status: approved
+  category: databases
+- en: relocatable
+  uk: переміщуваний
+  status: approved
+  category: databases
+  uk_alt:
+  - мобільний
+  - настроюваний
+- en: schema
+  uk: схема
+  status: approved
+  category: databases
+- en: source schema
+  uk: схема джерела
+  status: review
+  category: databases
+- en: sql
+  uk: SQL
+  status: review
+  category: databases
+- en: stored procedure
+  uk: збережена процедура
+  status: approved
+  category: databases
+- en: table
+  uk: таблиця
+  status: approved
+  category: databases
+- en: table cell
+  uk: клітинка таблиці
+  status: review
+  category: databases
+- en: transaction
+  uk: транзакція
+  status: approved
+  category: databases
+  uk_alt:
+  - справа
+  - угода
+  - ведення справи фонду
+- en: transaction processor
+  uk: процесор транзакцій
+  status: review
+  category: databases
+- en: trigger
+  uk: тригер
+  status: approved
+  category: databases
+  uk_alt:
+  - тригерна схема

@@ -1,0 +1,497 @@
+- en: arp
+  uk: ARP
+  status: review
+  category: networking
+- en: balanced cable
+  uk: симетричний кабель
+  status: review
+  category: networking
+- en: bandwidth
+  uk: пропускна здатність
+  status: approved
+  uk_alt:
+  - ширина каналу
+  - діапазон
+  - смуга частот
+  category: networking
+- en: bridge
+  uk: міст
+  status: approved
+  category: networking
+  uk_alt:
+  - місток
+  - перенісся
+- en: cable
+  uk: кабель
+  status: approved
+  uk_alt:
+  - кабель, шнур
+  - канат
+  - трос
+  category: networking
+- en: cable connector
+  uk: кабельний з'єднувач
+  status: approved
+  category: networking
+  uk_alt:
+  - кабельний рознім
+- en: cdn
+  uk: мережа доставки вмісту
+  status: review
+  category: networking
+- en: channel (message) switching center
+  uk: т вузол комутації каналів
+  status: review
+  category: networking
+  uk_alt:
+  - вузол комутації каналів
+  - центр комутації каналів
+- en: class c network
+  uk: мережа класу C
+  status: review
+  category: networking
+  uk_alt:
+  - мережа класу
+- en: coaxial cable
+  uk: коаксіальний кабель
+  status: approved
+  category: networking
+  uk_alt:
+  - коаксійний кабель
+- en: core network
+  uk: опорна мережа
+  status: review
+  category: networking
+- en: cors
+  uk: CORS
+  status: review
+  category: networking
+- en: dhcp
+  uk: DHCP
+  status: review
+  category: networking
+- en: dns
+  uk: DNS
+  status: review
+  category: networking
+- en: draft report
+  uk: попереднє повідомлення
+  status: approved
+  category: networking
+  uk_alt:
+  - чорновий звіт
+- en: dynamic host configuration protocol
+  uk: динамічний протокол конфігурації хосту
+  status: review
+  category: networking
+  uk_alt:
+  - протокол динамічного конфігурування вузла
+- en: exchange/sequenced packet exchange
+  uk: обмін пакетами міжмережевого
+  status: review
+  category: networking
+- en: export
+  uk: експорт
+  status: approved
+  category: networking
+  uk_alt:
+  - вивезення
+  - експортування
+- en: fiber laser
+  uk: волоконний лазер
+  status: approved
+  category: networking
+  uk_alt:
+  - лазер на скловолокні
+  - волокновий лазер
+- en: fiber optic coupler
+  uk: волоконно-оптичний з’єднувач
+  status: review
+  category: networking
+- en: frequency modulation synthesis
+  uk: синтез частотної модуляції
+  status: review
+  category: networking
+  uk_alt:
+  - pl від synthesis
+- en: ftp
+  uk: FTP
+  status: review
+  category: networking
+- en: gateway
+  uk: шлюз
+  status: approved
+  category: networking
+  uk_alt:
+  - гейтвей
+  - брама
+  - ворота
+- en: http
+  uk: HTTP
+  status: review
+  category: networking
+- en: https
+  uk: HTTPS
+  status: review
+  category: networking
+- en: hub
+  uk: хаб
+  status: review
+  category: networking
+  uk_alt:
+  - концентратор
+- en: icmp
+  uk: ICMP
+  status: review
+  category: networking
+- en: imap
+  uk: IMAP
+  status: review
+  category: networking
+- en: import
+  uk: імпорт
+  status: approved
+  category: networking
+  uk_alt:
+  - ввезення
+  - значення
+- en: import data
+  uk: імпорт даних
+  status: review
+  category: networking
+- en: information exchange network
+  uk: мережа обміну інформацією
+  status: review
+  category: networking
+  uk_alt:
+  - інформаційний обмін
+- en: intergalactic computer network
+  uk: міжгалактична комп'ютерна мережа
+  status: review
+  category: networking
+  uk_alt:
+  - міжгалактична комп'ютерна
+- en: internetwork packet
+  uk: обмін пакетами міжмережевого
+  status: review
+  category: networking
+  uk_alt:
+  - об'єднана мережа
+- en: ip-network
+  uk: IP-мережа
+  status: review
+  category: networking
+  uk_alt:
+  - ір-мережа
+- en: key transport
+  uk: транспортування
+  status: review
+  category: networking
+- en: lag
+  uk: лаг
+  status: review
+  category: networking
+  uk_alt:
+  - затримка
+- en: latency
+  uk: латенсі
+  status: review
+  category: networking
+  uk_alt:
+  - затримка
+- en: line switching
+  uk: перемикання ліній зв'язку
+  status: review
+  category: networking
+  uk_alt:
+  - комутація каналів
+- en: load balancer
+  uk: балансувальник навантаження
+  status: review
+  category: networking
+  uk_alt:
+  - лоад балансер
+- en: load balancing
+  uk: балансування навантаження
+  status: review
+  category: networking
+- en: local area network
+  uk: локальна мережа
+  status: approved
+  category: networking
+  uk_alt:
+  - мережа
+- en: local network
+  uk: локальна мережа
+  status: approved
+  category: networking
+- en: log off from the network
+  uk: вихід із мережі
+  status: review
+  category: networking
+- en: metro ethernet
+  uk: міський ethernet
+  status: review
+  category: networking
+- en: modem
+  uk: модем
+  status: approved
+  category: networking
+  uk_alt:
+  - модулятор-демодулятор
+  - модулятор–демодулятор
+- en: multiplexing
+  uk: мультиплексування
+  status: approved
+  category: networking
+  uk_alt:
+  - ущільнення
+  - ущільнювання
+- en: nat
+  uk: NAT
+  status: review
+  category: networking
+- en: necessary bandwidth
+  uk: необхідна смуга пропускання
+  status: review
+  category: networking
+  uk_alt:
+  - ширина необхідного діапазону частот
+  - необхідна смуга
+- en: network computer
+  uk: мережевий комп'ютер
+  status: review
+  category: networking
+- en: network interface card
+  uk: мережева карта
+  status: review
+  category: networking
+  uk_alt:
+  - мережева інтерфейсна карта
+- en: network layer
+  uk: мережевий рівень
+  status: approved
+  category: networking
+  uk_alt:
+  - рівень мережі
+  - сітковий рівень
+- en: network mobility
+  uk: мобільність мереж
+  status: review
+  category: networking
+- en: network sniffer
+  uk: мережний сніфер
+  status: review
+  category: networking
+- en: network worm
+  uk: мережний черв’як
+  status: review
+  category: networking
+- en: oes merges netware’s networking
+  uk: серверна операційна система
+  status: review
+  category: networking
+- en: online support
+  uk: оперативна підтримка
+  status: review
+  category: networking
+  uk_alt:
+  - на лінії
+- en: optical fiber amplifier
+  uk: оптоволоконний підсилювач
+  status: review
+  category: networking
+- en: packet
+  uk: пакет
+  status: review
+  category: networking
+- en: packet assembler/disassembler
+  uk: збирач/розбирач пакетів
+  status: review
+  category: networking
+  uk_alt:
+  - пакетний адаптер
+- en: packet flow
+  uk: потік пакетів
+  status: review
+  category: networking
+- en: packet loss rate
+  uk: інтенсивність втрат
+  status: review
+  category: networking
+- en: ping
+  uk: пінг
+  status: review
+  category: networking
+- en: pop3
+  uk: POP3
+  status: review
+  category: networking
+- en: port
+  uk: порт
+  status: approved
+  category: networking
+  uk_alt:
+  - гавань
+  - портове місто
+- en: protocol
+  uk: протокол
+  status: approved
+  uk_alt:
+  - протокол gprs системи
+  - протокол динамічного
+  - протокол керування
+  category: networking
+- en: proxy
+  uk: проксі
+  status: review
+  category: networking
+- en: public communication network
+  uk: мережа зв’язку загального
+  status: review
+  category: networking
+- en: rate limiting
+  uk: рейт лімітинг
+  status: review
+  category: networking
+  uk_alt:
+  - обмеження частоти запитів
+  - обмеження частоти
+- en: real time transport control protocol
+  uk: протокол керування транспортом у реальному часі
+  status: review
+  category: networking
+  uk_alt:
+  - протокол керування
+- en: report
+  uk: звіт
+  status: approved
+  category: networking
+  uk_alt:
+  - доповідь
+  - повідомлення
+- en: router
+  uk: роутер
+  status: approved
+  category: networking
+  uk_alt:
+  - маршрутизатор
+  - програма трасування
+- en: routing
+  uk: маршрутизація
+  status: approved
+  category: networking
+  uk_alt:
+  - траса
+  - курс
+- en: secunty gateway
+  uk: шлюз безпеки
+  status: review
+  category: networking
+- en: semantic network
+  uk: семантична мережа
+  status: approved
+  category: networking
+- en: smtp
+  uk: SMTP
+  status: review
+  category: networking
+- en: socket
+  uk: сокет
+  status: review
+  category: networking
+- en: softswitch
+  uk: софтсвіч
+  status: review
+  category: networking
+- en: software modem
+  uk: програмний модем
+  status: review
+  category: networking
+- en: ssh
+  uk: SSH
+  status: review
+  category: networking
+- en: subnet
+  uk: підмережа
+  status: review
+  category: networking
+  uk_alt:
+  - сабнет
+- en: subnet mask
+  uk: маска підмережі
+  status: review
+  category: networking
+- en: subnetwork-address
+  uk: адреса підмереж
+  status: review
+  category: networking
+- en: subreport
+  uk: підзвіт
+  status: approved
+  category: networking
+- en: support
+  uk: підтримка
+  status: approved
+  category: networking
+  uk_alt:
+  - саппорт
+  - допомога
+  - опора
+- en: switch
+  uk: свіч
+  status: approved
+  uk_alt:
+  - комутатор
+  - перемикач
+  - ключ
+  category: networking
+- en: switching
+  uk: комутація
+  status: review
+  uk_alt:
+  - комутувуання
+  - перевід на другу колію
+  - узагальнена
+  category: networking
+- en: tcp
+  uk: TCP
+  status: review
+  category: networking
+- en: tcp/ip
+  uk: TCP/IP
+  status: review
+  category: networking
+- en: temporal key integrity protocol
+  uk: протокол цілісності тимчасового ключа
+  status: review
+  category: networking
+  uk_alt:
+  - протокол цілісності тимчасового
+- en: transport
+  uk: транспортування
+  status: approved
+  category: networking
+  uk_alt:
+  - транспортувати
+- en: url
+  uk: URL
+  status: review
+  category: networking
+  uk_alt:
+  - посилання
+  - URL-адреса
+- en: vlan
+  uk: VLAN
+  status: review
+  category: networking
+- en: vpn
+  uk: VPN
+  status: review
+  category: networking
+- en: wireless network
+  uk: безпроводова мережа
+  status: review
+  category: networking
+  uk_alt:
+  - безпровідна мережа

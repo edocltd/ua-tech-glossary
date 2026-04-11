@@ -1,0 +1,1612 @@
+- en: absolute code
+  uk: абсолютний код
+  status: approved
+  category: dev
+  uk_alt:
+  - програма в абсолютних адресах
+- en: abstract class
+  uk: абстрактний клас
+  status: review
+  category: dev
+- en: abstract factory
+  uk: абстрактна фабрика
+  status: review
+  category: dev
+- en: abstract method
+  uk: абстрактний метод
+  status: review
+  category: dev
+- en: abstraction
+  uk: абстракція
+  status: review
+  category: dev
+- en: access modifier
+  uk: модифікатор доступу
+  status: review
+  category: dev
+- en: adapter pattern
+  uk: патерн адаптер
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон адаптера
+- en: adjacency list
+  uk: список суміжності
+  status: review
+  category: dev
+- en: adjacency matrix
+  uk: матриця суміжності
+  status: review
+  category: dev
+- en: agile
+  uk: аджайл
+  status: review
+  category: dev
+  uk_alt:
+  - гнучка методологія
+- en: algorithm
+  uk: алгоритм
+  status: approved
+  category: dev
+- en: algorithm theory
+  uk: теорія алгоритмів
+  status: review
+  category: dev
+- en: alphabetic code set
+  uk: абетковий кодовий набір
+  status: review
+  category: dev
+  uk_alt:
+  - буквений код
+  - алфавітний код
+  - абетковий кодовий
+- en: alphabetic string
+  uk: абетковий рядок
+  status: review
+  category: dev
+  uk_alt:
+  - текстовий рядок
+  - рядок букв
+- en: analog variable
+  uk: аналогова змінна
+  status: approved
+  category: dev
+  uk_alt:
+  - змінна в моделюючих приладах
+- en: api
+  uk: API
+  status: review
+  category: dev
+- en: api gateway
+  uk: API-шлюз
+  status: review
+  category: dev
+- en: api rate limiting
+  uk: обмеження частоти запитів
+  status: review
+  category: dev
+- en: applescript
+  uk: мова applescript
+  status: review
+  category: dev
+- en: array
+  uk: масив
+  status: approved
+  category: dev
+- en: array processor
+  uk: матричний процесор
+  status: approved
+  category: dev
+  uk_alt:
+  - векторний процесор
+- en: arrow function
+  uk: стрілкова функція
+  status: review
+  category: dev
+- en: arrow pointer
+  uk: стрілка-вказівник
+  status: review
+  category: dev
+- en: assembler
+  uk: асемблер
+  status: review
+  category: dev
+- en: assurance class
+  uk: клас вимог гарантій
+  status: review
+  category: dev
+- en: asynchronous
+  uk: асинхронний
+  status: review
+  category: dev
+- en: attribute class
+  uk: клас атрибута
+  status: review
+  category: dev
+  uk_alt:
+  - клас атрибутів
+- en: back end
+  uk: серверна частина
+  status: review
+  category: dev
+- en: balanced code
+  uk: збалансований код
+  status: review
+  category: dev
+- en: baudot code
+  uk: код бодо
+  status: approved
+  category: dev
+  uk_alt:
+  - телетайп
+  - п'ятирозрядний телеграфний код
+- en: benchmark
+  uk: бенчмарк
+  status: review
+  category: dev
+  uk_alt:
+  - тест продуктивності
+- en: binary code
+  uk: двійковий код
+  status: approved
+  category: dev
+  uk_alt:
+  - програма в двійковому коді
+  - бінарний код
+- en: binary code information exchange
+  uk: двійковий код обмінювання
+  status: review
+  category: dev
+  uk_alt:
+  - програма в двійковому коді
+  - двійковий код
+- en: binary operator
+  uk: двомісний оператор
+  status: review
+  category: dev
+- en: binary search
+  uk: бінарний пошук
+  status: review
+  category: dev
+  uk_alt:
+  - двійковий пошук
+- en: binary tree
+  uk: бінарне дерево
+  status: review
+  category: dev
+  uk_alt:
+  - двійкове дерево
+- en: bit string
+  uk: рядок бітів
+  status: approved
+  category: dev
+  uk_alt:
+  - бітовий рядок
+- en: boilerplate
+  uk: шаблонний код
+  status: review
+  category: dev
+- en: branch
+  uk: гілка
+  status: review
+  category: dev
+  uk_alt:
+  - бранч
+- en: breadth-first search
+  uk: пошук у ширину
+  status: review
+  category: dev
+  uk_alt:
+  - BFS
+- en: builder
+  uk: будувач
+  status: review
+  category: dev
+- en: builder pattern
+  uk: патерн білдер
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон будівельника
+- en: call stack
+  uk: стек викликів
+  status: review
+  category: dev
+- en: camel case
+  uk: верблюдячий регістр
+  status: review
+  category: dev
+  uk_alt:
+  - верблюдячий регістр
+- en: chain code
+  uk: ланцюговий код
+  status: approved
+  category: dev
+- en: chain of responsibility
+  uk: ланцюжок відповідальності
+  status: review
+  category: dev
+- en: circular queue
+  uk: циклічна черга
+  status: review
+  category: dev
+- en: class
+  uk: клас
+  status: approved
+  category: dev
+  uk_alt:
+  - класифікувати
+  - сортувати
+  - ставити поряд
+- en: class introduction
+  uk: опис класу
+  status: review
+  category: dev
+- en: class name
+  uk: назва класу
+  status: review
+  category: dev
+  uk_alt:
+  - ім'я класу
+  - назву класу
+- en: class of service
+  uk: клас обслуговування
+  status: review
+  category: dev
+- en: clean architecture
+  uk: чиста архітектура
+  status: review
+  category: dev
+- en: cli
+  uk: CLI
+  status: review
+  category: dev
+  uk_alt:
+  - командний рядок
+  - інтерфейс командного рядка
+- en: clone
+  uk: клонувати
+  status: review
+  category: dev
+- en: closure
+  uk: замикання
+  status: review
+  category: dev
+  uk_alt:
+  - клоужер
+- en: cms
+  uk: CMS
+  status: review
+  category: dev
+- en: code coverage
+  uk: покриття коду
+  status: review
+  category: dev
+  uk_alt:
+  - code coverage
+- en: code lock
+  uk: кодовий замок
+  status: review
+  category: dev
+- en: code page
+  uk: кодова сторінка
+  status: approved
+  category: dev
+- en: code review
+  uk: огляд коду
+  status: review
+  category: dev
+  uk_alt:
+  - огляд коду
+  - код-рев'ю
+- en: code sequence
+  uk: кодова послідовність
+  status: review
+  category: dev
+- en: code set
+  uk: кодовий набір
+  status: review
+  category: dev
+- en: code smell
+  uk: запах коду
+  status: review
+  category: dev
+  uk_alt:
+  - запах коду
+  - код-смел
+- en: code value
+  uk: значення коду
+  status: review
+  category: dev
+  uk_alt:
+  - кодове позначення
+  - кодоване позначення
+- en: code word
+  uk: кодова комбінація
+  status: review
+  category: dev
+  uk_alt:
+  - кодове слово
+- en: command pattern
+  uk: патерн команда
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон команди
+- en: commit
+  uk: коміт
+  status: review
+  category: dev
+  uk_alt:
+  - фіксація змін
+  - фіксація
+- en: compile
+  uk: скомпілювати
+  status: review
+  category: dev
+- en: compiler
+  uk: компілятор
+  status: review
+  category: dev
+- en: composite pattern
+  uk: патерн компонувальник
+  status: review
+  category: dev
+- en: computer program
+  uk: комп'ютерна програма
+  status: review
+  category: dev
+- en: computer programming
+  uk: комп'ютерне програмування
+  status: review
+  category: dev
+- en: concatenation
+  uk: конкатенація
+  status: review
+  category: dev
+  uk_alt:
+  - зчеплення
+- en: concurrency
+  uk: конкурентність
+  status: review
+  category: dev
+  uk_alt:
+  - паралелізм
+- en: conditional statement
+  uk: умовний оператор
+  status: review
+  category: dev
+- en: constant ratio code
+  uk: код з постійним співвідношенням
+  status: review
+  category: dev
+  uk_alt:
+  - код з постійною
+- en: constant-length code
+  uk: рівномірний код
+  status: review
+  category: dev
+- en: constructor
+  uk: конструктор
+  status: review
+  category: dev
+- en: content class
+  uk: клас вмісту
+  status: approved
+  category: dev
+- en: control flow
+  uk: потік виконання
+  status: review
+  category: dev
+- en: control object
+  uk: об’єкт керування
+  status: review
+  category: dev
+- en: control objective
+  uk: мета керування
+  status: review
+  uk_alt:
+  - ціль заходу безпеки
+  category: dev
+- en: copyright object
+  uk: об'єкт авторського права
+  status: review
+  category: dev
+  uk_alt:
+  - авторське право
+  - видавниче право
+- en: correcting code
+  uk: коректувальний код
+  status: review
+  category: dev
+  uk_alt:
+  - код з корекцією
+  - код з поправкою
+- en: country code
+  uk: код країни
+  status: approved
+  category: dev
+  uk_alt:
+  - код держави
+- en: coupling
+  uk: зв'язаність
+  status: review
+  category: dev
+- en: coverage object
+  uk: об'єкт покриття
+  status: review
+  category: dev
+  uk_alt:
+  - зона дії
+- en: cqrs
+  uk: CQRS
+  status: review
+  category: dev
+  uk_alt:
+  - розділення команд і запитів
+- en: cross-hair pointer
+  uk: хрестовидний вказівник
+  status: review
+  category: dev
+  uk_alt:
+  - прицільна сітка
+  - візирні лінії
+- en: css
+  uk: CSS
+  status: review
+  category: dev
+- en: currying
+  uk: каррінг
+  status: review
+  category: dev
+- en: cyclic code
+  uk: циклічний код
+  status: approved
+  category: dev
+- en: data structure
+  uk: структура даних
+  status: review
+  category: dev
+- en: data-driven programming
+  uk: програмування кероване даними
+  status: review
+  category: dev
+- en: dead code
+  uk: мертвий код
+  status: review
+  category: dev
+- en: debounce
+  uk: дебаунс
+  status: review
+  category: dev
+  uk_alt:
+  - запобігання дребезгу
+- en: debug
+  uk: дебаг
+  status: review
+  category: dev
+  uk_alt:
+  - зневадження
+  - відлагодження
+  - відлагоджувати
+- en: debugging
+  uk: дебаг
+  status: review
+  category: dev
+  uk_alt:
+  - зневадження
+- en: decorator pattern
+  uk: патерн декоратор
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон декоратора
+- en: dependency injection
+  uk: ін'єкція залежностей
+  status: review
+  category: dev
+  uk_alt:
+  - DI
+  - впровадження залежностей
+- en: depth-first search
+  uk: пошук у глибину
+  status: review
+  category: dev
+  uk_alt:
+  - DFS
+- en: description
+  uk: опис
+  status: approved
+  category: dev
+  uk_alt:
+  - змалювання
+  - вид
+- en: design pattern
+  uk: шаблон проєктування
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон проєктування
+  - патерн
+- en: destructor
+  uk: деструктор
+  status: review
+  category: dev
+- en: destructuring
+  uk: деструктуризація
+  status: review
+  category: dev
+- en: document library
+  uk: бібліотека документів
+  status: approved
+  category: dev
+- en: dom
+  uk: об'єктна модель документа
+  status: review
+  category: dev
+- en: domain-driven design
+  uk: DDD
+  status: review
+  category: dev
+  uk_alt:
+  - предметно-орієнтоване проєктування
+- en: doubly linked list
+  uk: двобічно зв'язаний список
+  status: review
+  category: dev
+- en: drawing object
+  uk: графічний об'єкт
+  status: review
+  category: dev
+- en: dry
+  uk: DRY
+  status: review
+  category: dev
+  uk_alt:
+  - не повторюйся
+- en: dry run
+  uk: пробний запуск
+  status: review
+  category: dev
+- en: dynamic programming
+  uk: динамічне програмування
+  status: review
+  category: dev
+- en: eager loading
+  uk: жадібне завантаження
+  status: review
+  category: dev
+- en: end-to-end testing
+  uk: e2e тестування
+  status: review
+  category: dev
+  uk_alt:
+  - наскрізне тестування
+- en: enum
+  uk: enum
+  status: review
+  category: dev
+  uk_alt:
+  - перелічуваний тип
+  - перелік
+- en: environment variable
+  uk: змінна середовища
+  status: review
+  category: dev
+  uk_alt:
+  - env-змінна
+- en: euler phi function
+  uk: функція ейлера
+  status: review
+  category: dev
+- en: event handler
+  uk: обробник подій
+  status: review
+  category: dev
+  uk_alt:
+  - івент хендлер
+- en: event loop
+  uk: цикл подій
+  status: review
+  category: dev
+  uk_alt:
+  - event loop
+- en: event sourcing
+  uk: event sourcing
+  status: review
+  category: dev
+  uk_alt:
+  - журналювання подій
+- en: event-driven architecture
+  uk: подієва архітектура
+  status: review
+  category: dev
+- en: executable program
+  uk: виконавча програма
+  status: review
+  category: dev
+  uk_alt:
+  - виконувана программа
+  - виконувана програма
+- en: exponentiation algorithm
+  uk: експоненціальний алгоритм
+  status: review
+  category: dev
+  uk_alt:
+  - піднесення до степеня
+- en: facade pattern
+  uk: патерн фасад
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон фасаду
+- en: factory pattern
+  uk: патерн фабрика
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон фабрики
+- en: favicon
+  uk: фавікон
+  status: review
+  category: dev
+- en: field code
+  uk: код поля
+  status: approved
+  category: dev
+- en: file variable
+  uk: файлова змінна
+  status: approved
+  category: dev
+  uk_alt:
+  - файлова перемінна
+  - перемінна типу "файл"
+- en: float
+  uk: float
+  status: review
+  category: dev
+  uk_alt:
+  - число з рухомою комою
+- en: fork
+  uk: форк
+  status: review
+  category: dev
+  uk_alt:
+  - відгалуження
+- en: formal parameter
+  uk: формальний параметр
+  status: review
+  category: dev
+- en: framework
+  uk: фреймворк
+  status: review
+  category: dev
+- en: front end
+  uk: клієнтська частина
+  status: review
+  category: dev
+- en: full-stack
+  uk: фулстек
+  status: review
+  category: dev
+  uk_alt:
+  - повний стек
+- en: function key
+  uk: функціональна клавіша
+  status: approved
+  category: dev
+  uk_alt:
+  - програмовна клавіша
+  - функційна клавіша
+- en: function keys
+  uk: функціональні клавіші
+  status: review
+  category: dev
+  uk_alt:
+  - програмовна клавіша
+- en: functional partitioning
+  uk: функціональне розбиття
+  status: approved
+  category: dev
+  uk_alt:
+  - функційна декомпозиція
+  - функційне розділяння
+- en: functional programming
+  uk: функціональне програмування
+  status: review
+  category: dev
+  uk_alt:
+  - фп
+- en: generator
+  uk: генератор
+  status: review
+  category: dev
+- en: getter
+  uk: гетер
+  status: review
+  category: dev
+- en: gray code
+  uk: код грея
+  status: review
+  category: dev
+- en: hamming code
+  uk: код хеммінга
+  status: review
+  category: dev
+  uk_alt:
+  - код хемінга
+- en: heap
+  uk: купа
+  status: review
+  category: dev
+  uk_alt:
+  - хіп
+- en: high-order function
+  uk: функція вищого порядку
+  status: review
+  category: dev
+- en: horizontal scaling
+  uk: горизонтальне масштабування
+  status: review
+  category: dev
+- en: ide
+  uk: IDE
+  status: review
+  category: dev
+  uk_alt:
+  - інтегроване середовище розробки
+- en: idempotent
+  uk: ідемпотентний
+  status: review
+  category: dev
+- en: identifier
+  uk: ідентифікатор
+  status: review
+  category: dev
+- en: immutable object
+  uk: незмінний об'єкт
+  status: review
+  category: dev
+- en: independent variable
+  uk: незалежна змінна
+  status: approved
+  category: dev
+  uk_alt:
+  - незалежні змінні
+  - аргумент
+- en: indication object
+  uk: об'єкт індикації
+  status: review
+  category: dev
+- en: infrastructure library (itil) change
+  uk: управління змінами в бібліотеці
+  status: review
+  category: dev
+- en: infrastructure library v3
+  uk: бібліотека інфраструктури
+  status: review
+  category: dev
+- en: inheritance
+  uk: наслідування
+  status: approved
+  category: dev
+  uk_alt:
+  - успадкування
+  - спадщина
+  - спадкоємне майно
+- en: integration test
+  uk: інтеграційний тест
+  status: review
+  category: dev
+- en: intelligence object
+  uk: об’єкт розвідки
+  status: review
+  category: dev
+- en: internal code
+  uk: внутрішній код
+  status: review
+  category: dev
+  uk_alt:
+  - нутрішній код
+- en: interpreter
+  uk: інтерпретатор
+  status: review
+  category: dev
+- en: inversion of control
+  uk: інверсія керування
+  status: review
+  category: dev
+  uk_alt:
+  - інверсія керування
+  - інверсія керування
+- en: iterator
+  uk: ітератор
+  status: review
+  category: dev
+- en: json
+  uk: JSON
+  status: review
+  category: dev
+- en: jsx
+  uk: JSX
+  status: review
+  category: dev
+- en: kernel
+  uk: ядро
+  status: review
+  category: dev
+  uk_alt:
+  - кернел
+- en: kiss
+  uk: KISS
+  status: review
+  category: dev
+  uk_alt:
+  - роби простіше
+- en: lazy loading
+  uk: лейзі лоадинг
+  status: review
+  category: dev
+  uk_alt:
+  - ліниве завантаження
+- en: library
+  uk: бібліотека
+  status: approved
+  category: dev
+  uk_alt:
+  - лібка
+  - набір книг
+  - серія книг
+- en: linked list
+  uk: зв'язний список
+  status: review
+  category: dev
+- en: linker
+  uk: лінкер
+  status: review
+  category: dev
+- en: linting
+  uk: лінтинг
+  status: review
+  category: dev
+- en: load testing
+  uk: навантажувальне тестування
+  status: review
+  category: dev
+- en: logical error
+  uk: логічна помилка
+  status: review
+  category: dev
+- en: loop
+  uk: цикл
+  status: approved
+  category: dev
+  uk_alt:
+  - луп
+- en: loop assertion
+  uk: циклічний оператор
+  status: review
+  category: dev
+- en: loop body
+  uk: тіло циклу
+  status: approved
+  category: dev
+- en: loophole
+  uk: лазівка
+  status: approved
+  category: dev
+- en: machine code
+  uk: машинний код
+  status: approved
+  category: dev
+  uk_alt:
+  - мова машини
+  - шифр одиниці устаткування
+- en: markup language
+  uk: мова розмітки
+  status: review
+  category: dev
+- en: memoization
+  uk: мемоїзація
+  status: review
+  category: dev
+- en: merge
+  uk: мердж
+  status: review
+  category: dev
+  uk_alt:
+  - злиття
+- en: merge sort
+  uk: сортування злиттям
+  status: review
+  category: dev
+- en: message class
+  uk: клас повідомлення
+  status: review
+  category: dev
+- en: message queue
+  uk: черга повідомлень
+  status: review
+  category: dev
+- en: method
+  uk: метод
+  status: approved
+  category: dev
+- en: methods
+  uk: методика
+  status: approved
+  category: dev
+- en: methods for testing and specification
+  uk: методи тестування та специфікації
+  status: review
+  category: dev
+- en: mocking
+  uk: мокінг
+  status: review
+  category: dev
+  uk_alt:
+  - мокування
+- en: module
+  uk: модуль
+  status: approved
+  category: dev
+- en: module strength
+  uk: модульна міцність
+  status: review
+  category: dev
+- en: monorepo
+  uk: монорепо
+  status: review
+  category: dev
+  uk_alt:
+  - монорепозиторій
+- en: mouse pointer
+  uk: вказівник мишки
+  status: review
+  category: dev
+  uk_alt:
+  - курсор, вказівник миші
+  - курсор мишки
+- en: multithreading
+  uk: багатопотоковість
+  status: review
+  category: dev
+- en: mutable object
+  uk: змінний об'єкт
+  status: review
+  category: dev
+- en: mutex
+  uk: м'ютекс
+  status: review
+  category: dev
+- en: mvc
+  uk: MVC
+  status: review
+  category: dev
+  uk_alt:
+  - MVC (модель-вид-контролер)
+- en: node
+  uk: нода
+  status: review
+  category: dev
+  uk_alt:
+  - вузол
+- en: 'null'
+  uk: 'null'
+  status: review
+  category: dev
+  uk_alt:
+  - null (порожнє значення)
+- en: object code
+  uk: об'єктний код
+  status: review
+  category: dev
+- en: object integrity
+  uk: цілісність об’єкта
+  status: review
+  category: dev
+- en: object integrity label
+  uk: мітка цілісності об'єкта
+  status: review
+  category: dev
+- en: object linking and embedding
+  uk: зв'язування та вбудовування об'єктів
+  status: review
+  category: dev
+  uk_alt:
+  - зв'язка і вставка об'єктів
+  - зв'язування і вбудовування об'єктів
+- en: object's activity sign
+  uk: ознака діяльності об'єкта
+  status: review
+  category: dev
+- en: object-oriented programming
+  uk: об'єктно-орієнтоване програмування
+  status: review
+  category: dev
+  uk_alt:
+  - об'єктно-орієнтоване програмування
+- en: observer pattern
+  uk: патерн обсервер
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон спостерігача
+- en: one-way function
+  uk: необоротна функція
+  status: review
+  category: dev
+- en: open source software
+  uk: програмне забезпечення з відкритим кодом
+  status: review
+  category: dev
+- en: optimum code
+  uk: оптимальний код
+  status: review
+  category: dev
+  uk_alt:
+  - найсприятливіші умови
+- en: package manager
+  uk: пакетний менеджер
+  status: review
+  category: dev
+  uk_alt:
+  - менеджер пакетів
+- en: pair programming
+  uk: парне програмування
+  status: review
+  category: dev
+- en: parity-check code
+  uk: код із контролем на парність
+  status: review
+  category: dev
+- en: parse
+  uk: парсити
+  status: review
+  category: dev
+  uk_alt:
+  - розібрати
+- en: personal-identification code
+  uk: ідентифікатор користувача
+  status: approved
+  category: dev
+- en: php
+  uk: PHP
+  status: review
+  category: dev
+- en: pointer
+  uk: поінтер
+  status: approved
+  category: dev
+  uk_alt:
+  - вказівник
+  - покажчик
+- en: policy module
+  uk: модуль політики
+  status: review
+  category: dev
+  uk_alt:
+  - лінія поведінки
+  - страховий поліс
+- en: polymorphism
+  uk: поліморфізм
+  status: review
+  category: dev
+- en: polynomial code
+  uk: поліноміальний код
+  status: approved
+  category: dev
+  uk_alt:
+  - поліномний код
+- en: postal code
+  uk: поштовий індекс
+  status: approved
+  category: dev
+  uk_alt:
+  - поштовий код
+- en: procedural programming
+  uk: процедурне програмування
+  status: review
+  category: dev
+- en: product object
+  uk: об'єкт продукту
+  status: review
+  category: dev
+  uk_alt:
+  - об'єкт комп'ютерної системи
+  - об'єкт кс
+  - об’єкт комп’ютерно
+- en: program
+  uk: програма
+  status: approved
+  category: dev
+- en: program bug
+  uk: баг у програмі
+  status: approved
+  category: dev
+  uk_alt:
+  - програмна закладка
+- en: program check
+  uk: контроль програмний
+  status: review
+  category: dev
+  uk_alt:
+  - перевірка програми
+- en: program icon
+  uk: значок програми
+  status: review
+  category: dev
+- en: program memory
+  uk: пам'ять програм
+  status: review
+  category: dev
+- en: program-sensitive fault
+  uk: програмочутливий збій
+  status: review
+  category: dev
+  uk_alt:
+  - програмночутливий дефект
+- en: programming paradigm
+  uk: парадигма програмування
+  status: review
+  category: dev
+- en: promise
+  uk: проміс
+  status: review
+  category: dev
+- en: pseudocode
+  uk: псевдокод
+  status: review
+  category: dev
+- en: pull request
+  uk: запит на злиття
+  status: review
+  category: dev
+  uk_alt:
+  - PR
+  - запит на злиття
+  - пул-реквест
+- en: queue
+  uk: черга
+  status: approved
+  category: dev
+- en: race condition
+  uk: рейс кондішн
+  status: review
+  category: dev
+- en: raml
+  uk: RAML
+  status: review
+  category: dev
+- en: real number
+  uk: дійсне число
+  status: review
+  category: dev
+- en: recursion
+  uk: рекурсія
+  status: review
+  category: dev
+- en: redundant code
+  uk: надлишковий код
+  status: approved
+  uk_alt:
+  - надмірний код
+  category: dev
+- en: refactoring
+  uk: рефакторинг
+  status: review
+  category: dev
+- en: reflexive code
+  uk: рефлексивний код
+  status: approved
+  category: dev
+- en: regression testing
+  uk: регресійне тестування
+  status: review
+  category: dev
+- en: regular expression
+  uk: регулярний вираз
+  status: review
+  category: dev
+  uk_alt:
+  - регулярка
+  - regex
+- en: repl
+  uk: REPL
+  status: review
+  category: dev
+  uk_alt:
+  - цикл читання-обчислення-виведення
+- en: repository
+  uk: репозиторій
+  status: review
+  category: dev
+  uk_alt:
+  - репа
+  - сховище
+- en: rest
+  uk: REST
+  status: review
+  category: dev
+- en: rest api
+  uk: REST API
+  status: review
+  category: dev
+- en: reversible code
+  uk: оборотний код
+  status: review
+  category: dev
+  uk_alt:
+  - двостороння тканина
+  - дволицьова тканина
+- en: review object
+  uk: об’єкт перегляду
+  status: review
+  category: dev
+- en: runtime
+  uk: рантайм
+  status: review
+  category: dev
+  uk_alt:
+  - середовище виконання
+  - час виконання
+- en: sample code
+  uk: зразок коду
+  status: review
+  category: dev
+  uk_alt:
+  - зразок програми
+  - приклад програми
+- en: scalability
+  uk: масштабованість
+  status: review
+  category: dev
+- en: script
+  uk: скрипт
+  status: approved
+  category: dev
+- en: self-checking code
+  uk: код з виявленням помилок
+  status: review
+  category: dev
+  uk_alt:
+  - код з виявленням помилок
+  - код із виявленням помилок
+  - код з виявленням
+- en: semaphore
+  uk: семафор
+  status: review
+  category: dev
+- en: serialization
+  uk: серіалізація
+  status: review
+  category: dev
+- en: setter
+  uk: сетер
+  status: review
+  category: dev
+- en: setup program
+  uk: інсталяційна програма
+  status: review
+  category: dev
+  uk_alt:
+  - програма інсталяції
+- en: single inline memory module
+  uk: одиночний модуль пам'яті
+  status: review
+  category: dev
+- en: singleton pattern
+  uk: патерн сінглтон
+  status: review
+  category: dev
+  uk_alt:
+  - одинак
+  - шаблон одинака
+- en: sitemap
+  uk: сайтмап
+  status: review
+  category: dev
+  uk_alt:
+  - карта сайту
+- en: soa
+  uk: SOA (сервісно-орієнтована архітектура)
+  status: review
+  category: dev
+- en: soap
+  uk: SOAP
+  status: review
+  category: dev
+- en: software engineering
+  uk: програмна інженерія
+  status: review
+  category: dev
+- en: software library
+  uk: бібліотека програм
+  status: review
+  category: dev
+  uk_alt:
+  - програмне забезпечення
+  - програмне програмове забезпечення
+- en: software-programmable
+  uk: програмно-керований
+  status: approved
+  category: dev
+  uk_alt:
+  - програмнореалізовний
+  - реалізовний програмно
+- en: solid
+  uk: SOLID
+  status: review
+  category: dev
+  uk_alt:
+  - принципи проєктування
+- en: sorting algorithm
+  uk: алгоритм сортування
+  status: review
+  category: dev
+- en: source code
+  uk: вихідний код
+  status: review
+  category: dev
+  uk_alt:
+  - сорс-код
+- en: space complexity
+  uk: просторова складність
+  status: review
+  category: dev
+- en: sprint
+  uk: спринт
+  status: review
+  category: dev
+- en: stack
+  uk: стек
+  status: approved
+  category: dev
+- en: stacking order
+  uk: накладення вікон
+  status: review
+  category: dev
+  uk_alt:
+  - порядок розташування
+- en: state machine
+  uk: скінченний автомат
+  status: review
+  category: dev
+  uk_alt:
+  - скінченний автомат
+  - стейт-машина
+- en: strategy pattern
+  uk: патерн стратегія
+  status: review
+  category: dev
+  uk_alt:
+  - шаблон стратегії
+- en: stress testing
+  uk: стрес-тестування
+  status: review
+  category: dev
+- en: string
+  uk: рядок
+  status: approved
+  category: dev
+  uk_alt:
+  - стрінг
+- en: string concatenation
+  uk: конкатенація рядків
+  status: review
+  category: dev
+- en: subclass
+  uk: підклас
+  status: review
+  category: dev
+- en: subscript
+  uk: підрядковий
+  status: review
+  category: dev
+  uk_alt:
+  - нижній індекс
+  - підрядковий знак
+- en: subscripting
+  uk: індексація
+  status: review
+  category: dev
+- en: subscription
+  uk: передплата
+  status: approved
+  category: dev
+  uk_alt:
+  - пожертва
+  - внесок
+- en: superclass
+  uk: суперклас
+  status: review
+  category: dev
+- en: svg
+  uk: SVG
+  status: review
+  category: dev
+  uk_alt:
+  - SVG (масштабована векторна графіка)
+- en: syntax error
+  uk: синтаксична помилка
+  status: approved
+  category: dev
+  uk_alt:
+  - синтаксна помилка
+- en: system description
+  uk: опис системи
+  status: approved
+  category: dev
+  uk_alt:
+  - системний опис
+- en: system object
+  uk: системний об'єкт
+  status: review
+  category: dev
+  uk_alt:
+  - системний об'єкт
+  - об’єкт комп’ютерно
+- en: technical debt
+  uk: технічний борг
+  status: review
+  category: dev
+  uk_alt:
+  - технічний борг
+  - техборг
+- en: technical protection method
+  uk: технічний метод захисту
+  status: review
+  category: dev
+- en: test-driven development
+  uk: TDD
+  status: review
+  category: dev
+  uk_alt:
+  - розробка через тестування
+- en: testing framework
+  uk: тестовий фреймворк
+  status: review
+  category: dev
+  uk_alt:
+  - фреймворк тестування
+- en: text editor
+  uk: текстовий редактор
+  status: review
+  category: dev
+- en: thread pool
+  uk: пул потоків
+  status: review
+  category: dev
+  uk_alt:
+  - пул потоків
+  - тред-пул
+- en: throttle
+  uk: тротлінг
+  status: review
+  category: dev
+  uk_alt:
+  - обмеження швидкості
+- en: time complexity
+  uk: часова складність
+  status: review
+  category: dev
+- en: transparent code
+  uk: прозорий код
+  status: review
+  category: dev
+- en: trust framework
+  uk: довірча структура
+  status: review
+  category: dev
+- en: type library
+  uk: бібліотека типів
+  status: review
+  category: dev
+- en: uat
+  uk: UAT (приймальне тестування)
+  status: review
+  category: dev
+- en: unit string
+  uk: одиничний рядок
+  status: review
+  category: dev
+- en: unit testing
+  uk: юніт-тестування
+  status: review
+  category: dev
+  uk_alt:
+  - модульне тестування
+- en: unitary code
+  uk: унітарний код
+  status: review
+  category: dev
+- en: uri
+  uk: URI (уніфікований ідентифікатор ресурсу)
+  status: review
+  category: dev
+- en: vaccine program
+  uk: програма вакцинації
+  status: review
+  category: dev
+  uk_alt:
+  - програма вакцинаці
+- en: variable
+  uk: змінна
+  status: approved
+  category: dev
+  uk_alt:
+  - вітри змінних напрямків
+  - змінні величини
+  - чинники
+- en: variable-length code
+  uk: код перемінної довжини
+  status: review
+  category: dev
+  uk_alt:
+  - код змінної довжини
+- en: variables
+  uk: змінні
+  status: review
+  category: dev
+  uk_alt:
+  - вітри змінних напрямків
+  - змінні величини
+  - числові характеристики
+- en: vcs
+  uk: VCS
+  status: review
+  category: dev
+- en: version control
+  uk: контроль версій
+  status: review
+  category: dev
+  uk_alt:
+  - керування версіями
+- en: vertical scaling
+  uk: вертикальне масштабування
+  status: review
+  category: dev
+- en: virtualization stack
+  uk: стек віртуалізації
+  status: review
+  category: dev
+- en: wait queue
+  uk: черга очікування
+  status: review
+  category: dev
+  uk_alt:
+  - '"залишайтесь на прийомі"'
+- en: web components
+  uk: вебкомпоненти
+  status: review
+  category: dev
+- en: webhook
+  uk: вебхук
+  status: review
+  category: dev
+  uk_alt:
+  - вебгук
+- en: xhtml
+  uk: XHTML
+  status: review
+  category: dev
+- en: xml
+  uk: XML
+  status: review
+  category: dev
+- en: yagni
+  uk: YAGNI
+  status: review
+  category: dev
+  uk_alt:
+  - не знадобиться
+- en: yaml
+  uk: YAML
+  status: review
+  category: dev
+- en: zip code
+  uk: поштовий індекс
+  status: approved
+  category: dev
+  uk_alt:
+  - поштовий код

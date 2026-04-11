@@ -1,31 +1,20 @@
 # YAML Schema for glossary entries
-# Every term in glossary/*.yaml MUST follow this format
+# Design principle: minimum fields for maximum portability.
+# Sources, decisions, discussion live outside glossary files:
+#   - docs/sources.md          — registry of all sources used
+#   - GitHub Issues (label: term-review) — voting & discussion
+#   - Git history              — when added/changed
 
-- term_en: "example"              # REQUIRED — English term (lowercase unless proper noun)
-  term_uk:                        # REQUIRED — array of Ukrainian translations
-    - value: "приклад"            # REQUIRED — Ukrainian translation
-      context: "загальний"        # REQUIRED — when to use this variant
-      preferred: true             # REQUIRED — recommended for new translations?
-      note: "optional note"       # OPTIONAL — extra explanation
-  abbreviation: "EX"             # OPTIONAL — common abbreviation
-  category: "general"            # REQUIRED — must match filename (general.yaml → "general")
-  pos: "noun"                    # OPTIONAL — part of speech: noun, verb, adjective, noun/verb
-  sources:                       # RECOMMENDED — where variants were found
-    - id: "microsoft-tbx"        # source identifier (see docs/sources-registry.md)
-      value: "приклад"           # what that source says
-      note: "optional"           # extra context about this source
-  decision: "docs/decisions/example.md"  # OPTIONAL — link to decision doc for disputed terms
-  related: ["sample", "instance"]        # OPTIONAL — related terms
-  added: "2026-04-10"           # REQUIRED — ISO date when added
-  updated: "2026-04-10"         # OPTIONAL — ISO date when last changed
-  status: "approved"            # REQUIRED — draft | review | approved | deprecated
+- en: "firewall"                    # REQUIRED — English term (lowercase)
+  uk: "міжмережевий екран"          # REQUIRED — recommended Ukrainian translation
+  uk_alt: ["фаєрвол"]              # OPTIONAL — other acceptable translations
+  category: "security"              # REQUIRED — must match glossary filename
+  status: "approved"                # REQUIRED — approved | review | deprecated
+  pos: "noun"                       # OPTIONAL — noun, verb, adj, abbr, phrase
+  context: "мережева безпека"       # OPTIONAL — disambiguates homonyms
+  related: ["proxy", "vpn"]         # OPTIONAL — related terms by en key
 
-# Status lifecycle:
-#   draft    → new term, needs review
-#   review   → under community discussion
-#   approved → consensus reached, ready for use
-#   deprecated → replaced or removed, keep for history
-
-# Category values (must match glossary filenames):
-#   general, git-vcs, web-frontend, web-backend,
-#   devops-ci, databases, security, ai-ml, mobile, ui-ux
+# Status: review → approved → deprecated
+# Categories: general, networking, security, dev, cloud,
+#   hardware, ai-ml, databases, devops-ci, ui-ux
+# Part of speech: noun, verb, adj, abbr, phrase

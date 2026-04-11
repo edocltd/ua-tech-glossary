@@ -1,0 +1,78 @@
+- en: active learning
+  uk: активне навчання
+  status: review
+  category: ai-ml
+- en: ai
+  uk: штучний інтелект
+  status: review
+  category: ai-ml
+- en: application clustering
+  uk: кластеризація додатків
+  status: review
+  category: ai-ml
+- en: artificial intelligence
+  uk: штучний інтелект
+  status: review
+  category: ai-ml
+- en: automated reasoning
+  uk: автоматизоване міркування
+  status: review
+  category: ai-ml
+- en: chatbot
+  uk: чат-бот
+  status: review
+  category: ai-ml
+- en: classification
+  uk: класифікація
+  status: review
+  category: ai-ml
+- en: computer vision
+  uk: комп'ютерний зір
+  status: review
+  category: ai-ml
+- en: confidentiality classification label
+  uk: гриф конфіденційності
+  status: review
+  category: ai-ml
+- en: data science
+  uk: наука про дані
+  status: review
+  category: ai-ml
+- en: declassification
+  uk: розсекречення
+  status: review
+  category: ai-ml
+- en: deep learning
+  uk: глибинне навчання
+  status: review
+  category: ai-ml
+  uk_alt:
+  - deep learning
+- en: information classification
+  uk: класифікація інформації
+  status: review
+  category: ai-ml
+- en: machine learning
+  uk: машинне навчання
+  status: review
+  category: ai-ml
+  uk_alt:
+  - ML
+- en: natural language processing
+  uk: обробка природної мови
+  status: review
+  category: ai-ml
+- en: neural network
+  uk: нейронна мережа
+  status: review
+  category: ai-ml
+- en: nlp
+  uk: NLP
+  status: review
+  category: ai-ml
+  uk_alt:
+  - обробка природної мови
+- en: sentiment analysis
+  uk: аналіз тональності
+  status: review
+  category: ai-ml

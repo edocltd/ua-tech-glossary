@@ -1,0 +1,561 @@
+- en: active disk unit
+  uk: активний накопичувач
+  status: review
+  category: hardware
+- en: active speakers
+  uk: активні аудіоколонки
+  status: review
+  category: hardware
+- en: adapter
+  uk: адаптер
+  status: approved
+  category: hardware
+  uk_alt:
+  - той, що адаптує літературний твір
+- en: aspect ratio
+  uk: співвідношення сторін
+  status: review
+  category: hardware
+- en: bios
+  uk: BIOS
+  status: review
+  category: hardware
+- en: boot disk
+  uk: завантажувальний диск
+  status: approved
+  category: hardware
+- en: cache
+  uk: кеш
+  status: review
+  category: hardware
+- en: cd-rom
+  uk: компакт-диск
+  status: approved
+  category: hardware
+  uk_alt:
+  - сі-ді-ром
+  - лазерний диск
+- en: chipset
+  uk: чіпсет
+  status: approved
+  category: hardware
+- en: circuit
+  uk: схема
+  status: approved
+  category: hardware
+- en: color depth
+  uk: глибина кольору
+  status: review
+  category: hardware
+- en: color monitor
+  uk: кольоровий монітор
+  status: approved
+  category: hardware
+- en: color printer
+  uk: кольоровий принтер
+  status: review
+  category: hardware
+- en: connector
+  uk: конектор
+  status: review
+  category: hardware
+  uk_alt:
+  - з'єднувач
+  - з'єднувач, рознім
+- en: controlled zone
+  uk: контрольована зона
+  status: review
+  category: hardware
+- en: cpu
+  uk: процесор
+  status: review
+  category: hardware
+  uk_alt:
+  - цп
+- en: datagram
+  uk: датаграма
+  status: approved
+  category: hardware
+  uk_alt:
+  - дейтаграма
+  - данограма
+- en: default drive
+  uk: дисковод за промовчанням
+  status: review
+  category: hardware
+  uk_alt:
+  - за замовчуванням
+- en: device
+  uk: пристрій
+  status: review
+  category: hardware
+  uk_alt:
+  - девайс
+- en: device driver
+  uk: драйвер пристрою
+  status: approved
+  category: hardware
+- en: diagram
+  uk: діаграма
+  status: approved
+  category: hardware
+  uk_alt:
+  - графік
+  - схема
+- en: disk
+  uk: диск
+  status: approved
+  category: hardware
+- en: disk space
+  uk: місце на диску
+  status: review
+  category: hardware
+  uk_alt:
+  - дисковий простір
+  - область дискової пам'яті
+- en: disk striping
+  uk: розшарування дисків
+  status: approved
+  category: hardware
+  uk_alt:
+  - чергування дисків
+- en: diskette drive
+  uk: дисковод гнучких дисків
+  status: review
+  category: hardware
+  uk_alt:
+  - дисковод для гнучких дискет
+- en: disks
+  uk: диски
+  status: review
+  category: hardware
+  uk_alt:
+  - масив недорогих дискових
+- en: display
+  uk: дисплей
+  status: approved
+  category: hardware
+  uk_alt:
+  - екран
+  - відобразити, показати
+  - показ
+- en: display name
+  uk: відображена назва
+  status: review
+  category: hardware
+  uk_alt:
+  - коротке ім'я, відображати як
+  - відображуване ім'я
+- en: drive
+  uk: диск
+  status: review
+  uk_alt:
+  - накопичувач
+  - дисковод, накопичувач
+  category: hardware
+- en: drive icon
+  uk: значок диска
+  status: review
+  category: hardware
+- en: driver
+  uk: драйвер
+  status: approved
+  category: hardware
+- en: dynamic memory
+  uk: динамічна пам'ять
+  status: approved
+  category: hardware
+- en: embedded memory
+  uk: вбудована пам'ять
+  status: review
+  category: hardware
+- en: embedded system
+  uk: вбудована система
+  status: review
+  category: hardware
+- en: ems memory
+  uk: відображувана пам'ять
+  status: review
+  category: hardware
+- en: external memory
+  uk: зовнішня пам'ять
+  status: approved
+  category: hardware
+  uk_alt:
+  - периферійна пам'ять
+- en: filled ellipse
+  uk: зафарбований еліпс
+  status: review
+  category: hardware
+- en: find printer
+  uk: знайти принтер
+  status: review
+  category: hardware
+- en: fixed disk
+  uk: незнімний диск
+  status: approved
+  category: hardware
+  uk_alt:
+  - незнімний стаціонарний диск
+  - жорсткий диск
+  - вінчестер
+- en: flat panel display
+  uk: плоский дисплей
+  status: approved
+  category: hardware
+  uk_alt:
+  - плоска індикаторна панель
+- en: flatbed scanner
+  uk: планшетний сканер
+  status: approved
+  category: hardware
+- en: format disk
+  uk: форматування диска
+  status: review
+  category: hardware
+  uk_alt:
+  - форматний диск
+- en: frame buffer
+  uk: буфер кадру
+  status: review
+  category: hardware
+  uk_alt:
+  - буфер кадру
+  - фреймбуфер
+- en: free disk space
+  uk: вільне місце на диску
+  status: review
+  category: hardware
+- en: hard drive recovery
+  uk: відновлення жорсткого диска
+  status: review
+  category: hardware
+- en: harddisk
+  uk: жорсткий диск
+  status: review
+  category: hardware
+- en: hierarchical temporal memory
+  uk: ієрархічна тимчасова пам'ять
+  status: review
+  category: hardware
+- en: image memory
+  uk: пам'ять зображення
+  status: approved
+  category: hardware
+  uk_alt:
+  - образна пам'ять
+- en: in-memory analytics
+  uk: аналітика в пам'яті
+  status: review
+  category: hardware
+  uk_alt:
+  - у пам'ять
+- en: installation disk
+  uk: інсталяційний диск
+  status: review
+  category: hardware
+- en: integrated circuit
+  uk: інтегральна схема
+  status: approved
+  category: hardware
+  uk_alt:
+  - мікросхема
+- en: internal bus
+  uk: внутрішня шина
+  status: review
+  category: hardware
+- en: internal hard drive
+  uk: внутрішній жорсткий диск
+  status: review
+  category: hardware
+- en: keyboard
+  uk: клавіатура
+  status: approved
+  category: hardware
+  uk_alt:
+  - комутатор
+- en: keyboard controller
+  uk: контролер клавіатури
+  status: review
+  category: hardware
+- en: keyboard layout
+  uk: розклад клавіатури
+  status: review
+  category: hardware
+  uk_alt:
+  - компонування клавіатури
+- en: loudspeaker
+  uk: гучномовець, голосник
+  status: review
+  category: hardware
+- en: magnetic disk storage
+  uk: накопичувач на магнітних дисках
+  status: review
+  category: hardware
+  uk_alt:
+  - магнітний диск
+- en: memory
+  uk: пам'ять
+  status: approved
+  category: hardware
+  uk_alt:
+  - здатність запам'ятовувати
+  - спогад
+- en: memory address
+  uk: адреса пам'яті
+  status: review
+  category: hardware
+  uk_alt:
+  - адреса пам'яті
+  - адреса комірки пам'яті
+- en: memory chip
+  uk: мікросхема пам'яті
+  status: review
+  category: hardware
+  uk_alt:
+  - кристал пам'яті
+  - іс пам'яті
+- en: memory clearing
+  uk: очищення пам’яті
+  status: review
+  category: hardware
+  uk_alt:
+  - очищення пам'яті
+- en: memory lock
+  uk: блокування пам'яті
+  status: review
+  category: hardware
+  uk_alt:
+  - замок пам'яті
+  - замок пам’яті
+- en: memory management
+  uk: керування пам'яттю
+  status: approved
+  category: hardware
+  uk_alt:
+  - розподіл пам'яті
+  - організація пам'яті
+- en: memory manager
+  uk: диспетчер пам'яті
+  status: review
+  category: hardware
+  uk_alt:
+  - здатність запам'ятовувати
+- en: memory protection
+  uk: захист пам’яті
+  status: review
+  category: hardware
+  uk_alt:
+  - захист пам'яті
+- en: microchip
+  uk: мікросхема
+  status: review
+  category: hardware
+- en: microprocessor
+  uk: мікропроцесор
+  status: approved
+  category: hardware
+  uk_alt:
+  - з мікропроцесорним управлінням
+  - мікропроцесорний
+- en: monitoring
+  uk: моніторинг
+  status: approved
+  category: hardware
+- en: motherboard
+  uk: материнська плата
+  status: approved
+  category: hardware
+  uk_alt:
+  - материнка
+  - системна плата
+- en: mouse
+  uk: миша
+  status: approved
+  category: hardware
+  uk_alt:
+  - мишка
+- en: mouse button
+  uk: кнопка мишки
+  status: approved
+  category: hardware
+- en: mouse click
+  uk: клацнути мишкою
+  status: review
+  category: hardware
+  uk_alt:
+  - клацання кнопкою мишки
+- en: multiprocessor
+  uk: багатопроцесорна система
+  status: approved
+  category: hardware
+  uk_alt:
+  - мультипроцесор
+- en: on-chip cache
+  uk: внутрішня кеш-пам'ять
+  status: review
+  category: hardware
+- en: permanent memory
+  uk: постійна пам'ять
+  status: review
+  category: hardware
+  uk_alt:
+  - довгочасна пам'ять
+- en: pixel
+  uk: піксель
+  status: approved
+  category: hardware
+  uk_alt:
+  - піксел
+  - точка растру
+- en: preprocessor
+  uk: препроцесор
+  status: approved
+  category: hardware
+  uk_alt:
+  - процесор попередньої обробки
+  - попередній процесор
+- en: printer
+  uk: принтер
+  status: approved
+  category: hardware
+  uk_alt:
+  - друкар
+  - власник друкарні
+- en: printer driver
+  uk: драйвер принтера
+  status: review
+  category: hardware
+- en: processor
+  uk: процесор
+  status: approved
+  category: hardware
+- en: protected memory
+  uk: захищена пам'ять
+  status: approved
+  category: hardware
+- en: ram
+  uk: оперативка
+  status: review
+  category: hardware
+  uk_alt:
+  - оперативна пам'ять
+  - RAM
+- en: refresh rate
+  uk: частота оновлення
+  status: review
+  category: hardware
+- en: register
+  uk: регістр
+  status: approved
+  uk_alt:
+  - журнал
+  category: hardware
+- en: registered user
+  uk: зареєстрований користувач
+  status: approved
+  category: hardware
+- en: scanner
+  uk: сканер
+  status: approved
+  category: hardware
+- en: segmented memory
+  uk: сегментована пам'ять
+  status: review
+  category: hardware
+  uk_alt:
+  - ділити на частини
+  - ділитися на частини
+- en: sensor
+  uk: сенсор
+  status: review
+  category: hardware
+  uk_alt:
+  - давач
+- en: sequential circuit
+  uk: послідовна схема
+  status: review
+  category: hardware
+- en: setup disk
+  uk: інсталяційний диск
+  status: review
+  category: hardware
+- en: shadow memory
+  uk: затінювана пам'ять
+  status: review
+  category: hardware
+- en: slot
+  uk: рознім, гніздо
+  status: review
+  category: hardware
+- en: speaker volume control
+  uk: регулятор голосності
+  status: review
+  category: hardware
+  uk_alt:
+  - регулятор гучності динаміка
+- en: ssd
+  uk: SSD
+  status: review
+  category: hardware
+  uk_alt:
+  - твердотільний накопичувач
+- en: system memory
+  uk: системна пам'ять
+  status: review
+  category: hardware
+- en: texture memory
+  uk: пам'ять текстур
+  status: review
+  category: hardware
+  uk_alt:
+  - будова тканини
+  - щільність тканини
+- en: time slot
+  uk: часовий квант
+  status: review
+  category: hardware
+  uk_alt:
+  - вікно вильоту
+  - часовий проміжок
+- en: untitled
+  uk: неназваний
+  status: approved
+  category: hardware
+  uk_alt:
+  - нетитулований
+  - неозаглавлений
+- en: usb
+  uk: USB
+  status: review
+  category: hardware
+- en: venn diagram
+  uk: діаграма венна
+  status: approved
+  category: hardware
+- en: virtual circuit
+  uk: віртуальний канал
+  status: approved
+  category: hardware
+- en: virtual memory
+  uk: віртуальна пам'ять
+  status: approved
+  category: hardware
+- en: virtual processor
+  uk: віртуальний процесор
+  status: approved
+  category: hardware
+- en: voice controller
+  uk: голосове керування
+  status: review
+  category: hardware
+- en: volatile memory
+  uk: енергозалежна пам'ять
+  status: approved
+  category: hardware
+- en: word processor
+  uk: текстовий процесор
+  status: approved
+  category: hardware
+  uk_alt:
+  - текстовий редактор
