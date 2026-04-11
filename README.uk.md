@@ -15,7 +15,7 @@
 
 ---
 
-**2980 термінів** · **10 категорій** · **YAML-формат** · **Живі переклади**
+**2995 термінів** · **11 категорій** · **YAML-формат** · **Живі переклади**
 
 Перший переклад — як реально кажуть IT-шники в Україні (баг, деплой, коміт, фіча).
 Альтернативи — формальні стандартні варіанти (помилка, розгортання, фіксація, функціонал).
@@ -26,7 +26,35 @@
 
 ### Людям — просто читати
 
-Відкрий потрібний файл у `glossary/` і знайди термін:
+**📋 Зручні таблиці** — відкрий будь-який файл у [`glossary/md/`](glossary/md/) і переглядай терміни як таблицю:
+
+| EN | UK | Альтернативи | Статус |
+|---|---|---|---|
+| firewall | файрвол | міжмережевий екран, брандмауер | ✅ |
+| deploy | деплой | розгортання | 🔍 |
+
+Категорії: [general](glossary/md/general.md) · [dev](glossary/md/dev.md) · [security](glossary/md/security.md) · [networking](glossary/md/networking.md) · [hardware](glossary/md/hardware.md) · [databases](glossary/md/databases.md) · [ui-ux](glossary/md/ui-ux.md) · [cloud](glossary/md/cloud.md) · [ai-ml](glossary/md/ai-ml.md) · [devops-ci](glossary/md/devops-ci.md) · [git-vcs](glossary/md/git-vcs.md)
+
+**🔍 Локальний пошук** — знайди будь-який термін англійською чи українською:
+
+```bash
+python scripts/search.py firewall
+#  ✅ [security    ] firewall                 → файрвол  alt: міжмережевий екран, брандмауер
+
+python scripts/search.py деплой
+#  🔍 [devops-ci   ] deployment               → деплой  alt: розгортання
+
+python scripts/search.py --category dev pattern
+#  (пошук тільки в категорії dev)
+```
+
+**🔄 Оновити MD після змін** — якщо змінив будь-який YAML-файл, перегенеруй таблиці:
+
+```bash
+python scripts/generate_md.py
+```
+
+**📦 Raw YAML** — для інтеграції у свій проєкт використовуй файли з `glossary/`:
 
 ```yaml
 - en: firewall
@@ -53,7 +81,6 @@ import yaml
 with open('glossary/dev.yaml') as f:
     terms = yaml.safe_load(f)
 
-# Словник en → uk
 lookup = {t['en']: t['uk'] for t in terms}
 print(lookup['deploy'])  # деплой
 ```
@@ -158,7 +185,7 @@ ua-tech-glossary/
 ├── glossary/
 │   ├── _schema.yaml          # Схема записів
 │   ├── general.yaml           # Загальні терміни (2102)
-│   ├── git-vcs.yaml           # Github терміни (15)
+│   ├── git-vcs.yaml           # Git та VCS терміни (15)
 │   ├── dev.yaml               # Розробка, мови, патерни (316)
 │   ├── security.yaml          # Кібербезпека, криптографія (149)
 │   ├── hardware.yaml          # Залізо, пам'ять, периферія (107)
@@ -167,10 +194,13 @@ ua-tech-glossary/
 │   ├── databases.yaml         # Бази даних, SQL (64)
 │   ├── cloud.yaml             # Хмари, віртуалізація (22)
 │   ├── ai-ml.yaml             # ШІ, машинне навчання (18)
-│   └── devops-ci.yaml         # DevOps, CI/CD (13)
+│   ├── devops-ci.yaml         # DevOps, CI/CD (13)
+│   └── md/                    # 📋 MD-таблиці для перегляду (автогенерація)
 ├── docs/
 │   └── sources.md             # Реєстр джерел
 ├── scripts/
+│   ├── search.py              # 🔍 Пошук термінів по EN/UK
+│   ├── generate_md.py         # 🔄 Генерація MD-таблиць з YAML
 │   ├── verify_multitran.py    # Верифікація через Multitran
 │   └── scrape_multitran.py    # Скрапер Multitran (локальний запуск)
 ├── .github/
